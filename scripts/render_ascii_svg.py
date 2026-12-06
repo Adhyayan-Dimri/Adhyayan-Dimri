@@ -15,15 +15,17 @@ def image_to_ascii_lines(
     charset: str,
     invert: bool = False,
 ) -> List[str]:
-    """Map grayscale pixels to monochrome ASCII rows preserving character aspect ratio."""
+    """Map luminance to ASCII characters for dark-background rendering.
+
+    Dark pixels (0, e.g. black background) map to sparse characters/spaces;
+    bright pixels (255, e.g. skin highlights) map to dense characters.
+    """
     gray = image.convert("L")
     src_w, src_h = gray.size
-    # Monospace characters are roughly twice as tall as they are wide.
-    char_aspect = 0.52
+    char_aspect = 0.50
     rows = max(1, int((src_h / src_w) * columns * char_aspect))
     resized = gray.resize((columns, rows), Image.Resampling.LANCZOS)
 
-    # Default expects pure-white background (255 -> space) and dark subject (0 -> dense char).
     ramp = charset if not invert else charset[::-1]
     max_idx = len(ramp) - 1
 
@@ -33,21 +35,24 @@ def image_to_ascii_lines(
         row_chars = []
         for x in range(columns):
             lum = pixels[x, y]
-            darkness = (255 - lum) / 255.0
-            idx = min(max_idx, max(0, int(round(darkness * max_idx))))
+            # Treat near-black background as blank space so outer silhouette stays crisp.
+            if not invert and lum < 14:
+                row_chars.append(" ")
+                continue
+            brightness = (lum / 255.0) ** 0.85
+            idx = min(max_idx, max(0, int(round(brightness * max_idx))))
             row_chars.append(ramp[idx])
         lines.append("".join(row_chars).rstrip())
     return lines
 
 
 def create_sample_portrait(size: int = 240) -> Image.Image:
-    """Create a clean silhouette placeholder image on white for offline verification."""
-    img = Image.new("L", (size, size), 255)
+    """Create a clean silhouette placeholder image on black for offline verification."""
+    img = Image.new("L", (size, size), 0)
     draw = ImageDraw.Draw(img)
-    # Stylized head-and-shoulders terminal avatar silhouette
-    draw.ellipse((78, 34, 162, 118), fill=40)
-    draw.chord((36, 124, 204, 250), start=180, end=360, fill=55)
-    draw.ellipse((94, 54, 146, 102), fill=150)
+    draw.ellipse((78, 34, 162, 118), fill=210)
+    draw.chord((36, 124, 204, 250), start=180, end=360, fill=170)
+    draw.ellipse((94, 54, 146, 102), fill=120)
     return img
 
 
@@ -60,13 +65,14 @@ def render_ascii_svg(
     """Write a self-contained SVG that types/prints ASCII rows top-to-bottom."""
     theme = config["theme"]
     ascii_cfg = config["ascii"]
-    font_size = int(ascii_cfg.get("font_size", 10))
-    row_delay_ms = int(ascii_cfg.get("row_delay_ms", 22))
-    line_height = round(font_size * 1.18, 2)
+    font_size = float(ascii_cfg.get("font_size", 6.5))
+    row_delay_ms = int(ascii_cfg.get("row_delay_ms", 16))
+    line_height = round(font_size * 1.20, 2)
+    ascii_fg = theme.get("ascii_fg", theme["accent"])
 
     pad_x = 18
     top_y = 56
-    bottom_pad = 26
+    bottom_pad = 24
     height = int(top_y + len(lines) * line_height + bottom_pad)
     username = config.get("github_username", "user")
 
@@ -106,7 +112,7 @@ def render_ascii_svg(
     }}
     .row {{
       font-size: {font_size}px;
-      fill: {theme["accent"]};
+      fill: {ascii_fg};
       opacity: 0;
       animation: typeRow 120ms ease-out forwards;
     }}
@@ -181,8 +187,11 @@ def main() -> None:
 
     lines = image_to_ascii_lines(
         image=img,
-        columns=int(ascii_cfg.get("columns", 64)),
-        charset=ascii_cfg.get("charset", " .:-=+*#%@"),
+        columns=int(ascii_cfg.get("columns", 92)),
+        charset=ascii_cfg.get(
+            "charset",
+            " .'`^\",:;Il!i><~+_-?][}{1)(|/tfjrxnuvczXYUJCLQ0OZmwqpdbkhao*#MW&8%B@$",
+        ),
         invert=bool(ascii_cfg.get("invert", False)),
     )
     out = render_ascii_svg(lines=lines, output_path=args.output, config=cfg)
