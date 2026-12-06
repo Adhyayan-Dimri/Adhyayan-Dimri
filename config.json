@@ -1,0 +1,40 @@
+{
+  "github_username": "Adhyayan-Dimri",
+  "terminal_title": "adhyayan — zsh",
+  "theme": {
+    "bg": "#0d1117",
+    "panel_bg": "#161b22",
+    "border": "#30363d",
+    "text": "#e6edf3",
+    "muted": "#8b949e",
+    "accent": "#39d353",
+    "accent_alt": "#58a6ff",
+    "heatmap_levels": [
+      "#161b22",
+      "#0e4429",
+      "#006d32",
+      "#26a641",
+      "#39d353"
+    ]
+  },
+  "ascii": {
+    "columns": 64,
+    "charset": " .:-=+*#%@",
+    "invert": false,
+    "row_delay_ms": 22,
+    "font_size": 10
+  },
+  "info_card": {
+    "prompt": "adhyayan@mit:~$ neofetch",
+    "header": "Adhyayan Dimri",
+    "fields": [
+      {"key": "User", "value": "Adhyayan Dimri"},
+      {"key": "Role", "value": "CSE Undergraduate"},
+      {"key": "College", "value": "Manipal Institute of Technology"},
+      {"key": "Languages", "value": "Java, Python, C, JavaScript"},
+      {"key": "Interests", "value": "AI, Software Development, Open Source"},
+      {"key": "Currently", "value": "Building Projects"},
+      {"key": "GitHub", "value": "github.com/Adhyayan-Dimri"}
+    ]
+  }
+}

@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="364" viewBox="0 0 460 364" role="img" aria-label="Neofetch profile info card">
+  <style>
+    .line, .cursor {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+      font-size: 12px;
+    }
+    .line {
+      opacity: 0;
+      animation: fadeLine 260ms ease-out forwards;
+    }
+    .header {
+      font-size: 14px;
+      font-weight: 700;
+      fill: #39d353;
+    }
+    .accent { fill: #39d353; font-weight: 700; }
+    .muted  { fill: #8b949e; }
+    .key    { fill: #58a6ff; font-weight: 600; }
+    .val    { fill: #e6edf3; }
+    .swatches {
+      opacity: 0;
+      animation: fadeLine 300ms ease-out forwards;
+      animation-delay: 1025ms;
+    }
+    .cursor {
+      fill: #39d353;
+      opacity: 0;
+      animation: blink 1s step-end infinite;
+      animation-delay: 1145ms;
+    }
+    @keyframes fadeLine {
+      from { opacity: 0; transform: translateY(4px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes blink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+  </style>
+  <rect x="0.5" y="0.5" width="459" height="363" rx="12" fill="#0d1117" stroke="#30363d"/>
+  <path d="M1 12 A11 11 0 0 1 12 1 H448 A11 11 0 0 1 459 12 V34 H1 Z" fill="#161b22"/>
+  <line x1="1" y1="34" x2="459" y2="34" stroke="#30363d"/>
+  <circle cx="20" cy="17.5" r="5" fill="#ff5f56"/>
+  <circle cx="36" cy="17.5" r="5" fill="#ffbd2e"/>
+  <circle cx="52" cy="17.5" r="5" fill="#27c93f"/>
+  <text x="230" y="21" text-anchor="middle" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">Adhyayan-Dimri — neofetch</text>
+  <text class="line" x="20" y="60" style="animation-delay:0ms"><tspan class="accent">❯</tspan> <tspan class="muted">adhyayan@mit:~$ neofetch</tspan></text>
+  <text class="line header" x="20" y="84" style="animation-delay:110ms">Adhyayan Dimri</text>
+  <text class="line muted" x="20" y="108" style="animation-delay:200ms">────────────────────</text>
+  <text class="line" x="20" y="132" style="animation-delay:280ms"><tspan class="key">User:</tspan> <tspan class="val">Adhyayan Dimri</tspan></text>
+  <text class="line" x="20" y="156" style="animation-delay:375ms"><tspan class="key">Role:</tspan> <tspan class="val">CSE Undergraduate</tspan></text>
+  <text class="line" x="20" y="180" style="animation-delay:470ms"><tspan class="key">College:</tspan> <tspan class="val">Manipal Institute of Technology</tspan></text>
+  <text class="line" x="20" y="204" style="animation-delay:565ms"><tspan class="key">Languages:</tspan> <tspan class="val">Java, Python, C, JavaScript</tspan></text>
+  <text class="line" x="20" y="228" style="animation-delay:660ms"><tspan class="key">Interests:</tspan> <tspan class="val">AI, Software Development, Open Source</tspan></text>
+  <text class="line" x="20" y="252" style="animation-delay:755ms"><tspan class="key">Currently:</tspan> <tspan class="val">Building Projects</tspan></text>
+  <text class="line" x="20" y="276" style="animation-delay:850ms"><tspan class="key">GitHub:</tspan> <tspan class="val">github.com/Adhyayan-Dimri</tspan></text>
+  <g class="swatches">
+    <rect x="20" y="308" width="18" height="10" rx="2" fill="#ff5f56"/>
+    <rect x="44" y="308" width="18" height="10" rx="2" fill="#ffbd2e"/>
+    <rect x="68" y="308" width="18" height="10" rx="2" fill="#27c93f"/>
+    <rect x="92" y="308" width="18" height="10" rx="2" fill="#58a6ff"/>
+    <rect x="116" y="308" width="18" height="10" rx="2" fill="#bc8cff"/>
+    <rect x="140" y="308" width="18" height="10" rx="2" fill="#39d353"/>
+    <rect x="164" y="308" width="18" height="10" rx="2" fill="#8b949e"/>
+  </g>
+  <text class="cursor" x="20" y="342">❯ █</text>
+</svg>
