@@ -9,6 +9,7 @@
     "muted": "#8b949e",
     "accent": "#39d353",
     "accent_alt": "#58a6ff",
+    "accent_purple": "#bc8cff",
     "ascii_fg": "#c9f7d6",
     "heatmap_levels": [
       "#161b22",
@@ -26,18 +27,35 @@
     "font_size": 6.5
   },
   "info_card": {
-    "prompt": "adhyayan@mit-blr:~$ neofetch",
+    "prompt": "adhyayan@mit-blr:~$ neofetch --profile",
     "header": "Adhyayan Dimri",
-    "fields": [
-      {"key": "Role", "value": "CSE Undergrad @ MIT Bengaluru"},
-      {"key": "Experience", "value": "AI Dev Intern @ Internloom · ex-GEMS"},
-      {"key": "Highlight", "value": "Google Student Ambassador 2026"},
-      {"key": "Languages", "value": "Java, Python, C, JS, SQL, Swift"},
-      {"key": "AI & ML", "value": "PyTorch, TF, YOLO, RAG, PennyLane"},
-      {"key": "Web & DevOps", "value": "FastAPI, React, Node, Docker, K8s"},
-      {"key": "Projects", "value": "AeroFlow · QSVM-NeuroDx · Ocula"},
-      {"key": "Awards", "value": "SIH '26 1st (MIT) · HackSprint Finalist"},
-      {"key": "Education", "value": "B.Tech CSE '29 · CGPA 8.20"}
+    "badge": "B.Tech CSE '29",
+    "sections": [
+      {
+        "title": "PROFILE",
+        "items": [
+          {"key": "Role", "value": "CSE Undergrad @ MIT Bengaluru"},
+          {"key": "Exp", "value": "AI Dev Intern @ Internloom · ex-GEMS"},
+          {"key": "Campus", "value": "Google Student Ambassador 2026"},
+          {"key": "Awards", "value": "2x National Hackathon Finalist"}
+        ]
+      },
+      {
+        "title": "STACK",
+        "items": [
+          {"key": "Langs", "value": "Python · Java · C · JS · SQL · Swift"},
+          {"key": "AI/ML", "value": "PyTorch · TF · YOLO · RAG · PennyLane"},
+          {"key": "Infra", "value": "FastAPI · React · Node · Docker · K8s"}
+        ]
+      },
+      {
+        "title": "SHIPPED",
+        "items": [
+          {"key": "AeroFlow", "value": "Airport Ops AI (-48.3% wait time)"},
+          {"key": "QSVM-Dx", "value": "6-Qubit MRI Classifier (87.8% acc)"},
+          {"key": "Ocula", "value": "Edge Threat Vision (458 MB RAM)"}
+        ]
+      }
     ]
   }
 }
