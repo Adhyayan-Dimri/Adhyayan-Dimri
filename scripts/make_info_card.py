@@ -128,7 +128,6 @@ def render_info_card(config: dict, output_path: Path, width: int = 480) -> Path:
         border=theme["border"],
         panel_bg=theme["panel_bg"],
         muted=theme["muted"],
-        title=f"{username} — neofetch",
     )
 
     svg = f"""<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-label="Neofetch profile info card">

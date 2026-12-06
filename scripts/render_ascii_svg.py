@@ -83,7 +83,6 @@ def render_ascii_svg(
         border=theme["border"],
         panel_bg=theme["panel_bg"],
         muted=theme["muted"],
-        title=f"{username} — ascii-portrait",
     )
 
     text_rows = []

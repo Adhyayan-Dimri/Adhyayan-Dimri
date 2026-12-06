@@ -27,11 +27,18 @@ def terminal_window_frame(
     border: str,
     panel_bg: str,
     muted: str,
-    title: str,
+    title: str = "",
 ) -> str:
     """Return SVG markup for a macOS/Linux-style terminal window frame."""
-    safe_title = xml_escape(title)
-    cx = width // 2
+    title_el = ""
+    if title:
+        safe_title = xml_escape(title)
+        cx = width // 2
+        title_el = (
+            f'  <text x="{cx}" y="21" text-anchor="middle" fill="{muted}" '
+            f'font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" '
+            f'font-size="11">{safe_title}</text>\n'
+        )
     return (
         f'  <rect x="0.5" y="0.5" width="{width - 1}" height="{height - 1}" '
         f'rx="12" fill="{bg}" stroke="{border}"/>\n'
@@ -41,7 +48,5 @@ def terminal_window_frame(
         f'  <circle cx="20" cy="17.5" r="5" fill="#ff5f56"/>\n'
         f'  <circle cx="36" cy="17.5" r="5" fill="#ffbd2e"/>\n'
         f'  <circle cx="52" cy="17.5" r="5" fill="#27c93f"/>\n'
-        f'  <text x="{cx}" y="21" text-anchor="middle" fill="{muted}" '
-        f'font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" '
-        f'font-size="11">{safe_title}</text>\n'
+        f"{title_el}"
     )
