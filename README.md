@@ -13,7 +13,7 @@
 
 <br />
 
-## 👋 The short version
+## ⚡ What I build
 
 I’m **Adhyayan Dimri**, a Computer Science student at **MIT Bengaluru, Class of 2029**. I build applied AI systems from the first model call to the last-mile interface: edge video intelligence, quantum-classical ML, voice agents, and tools that make complex data easier to use.
 
@@ -31,54 +31,28 @@ My favorite problems sit at the seams: how a model gets its input, when it shoul
 
 <img src="./assets/info-card.svg" alt="Animated neofetch profile dashboard with experience, engineering toolkit, and featured systems" width="100%" />
 
-<br /><br />
-
-<img src="./assets/ascii-portrait.svg" alt="Animated ASCII portrait, rendered from pixels as a terminal character field" width="62%" />
-
 </div>
 
 <br />
 
-## 🧭 Experience & recognition
-
 <table>
 <tr>
-<td width="50%" valign="top">
-
-### CURRENT ROLE / 2026
-
-## AI Development Intern
-
-**Internloom**
-
+<td width="38%" valign="middle" align="center">
+<img src="./assets/ascii-portrait.svg" alt="Animated ASCII portrait, rendered from pixels as a terminal character field" width="100%" />
 </td>
-<td width="50%" valign="top">
+<td width="62%" valign="top">
 
-### CAMPUS / 2026
+## 🧭 Experience, recognition & education
 
-## Google Student Ambassador
+<p><strong>AI Development Intern · Internloom</strong><br />Applied AI development experience.</p>
 
-**Student developer community**
+<p><strong>Google Student Ambassador · 2026</strong><br />Representing Google’s student developer community at MIT Bengaluru.</p>
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+<p><strong>National Hackathon Finalist · 2×</strong><br />Two-time finalist in national hackathon competitions.</p>
 
-### PREVIOUS EXPERIENCE
+<p><strong>GEMS Intern · GMR Engineering & Management Services</strong><br />Industry internship experience with GMR Engineering & Management Services.</p>
 
-## GEMS Internship
-
-**GMR Engineering & Management Services**
-
-</td>
-<td width="50%" valign="top">
-
-### EDUCATION / '29
-
-## Computer Science
-
-**MIT Bengaluru · B.Tech**
+<p><strong>B.Tech, Computer Science · MIT Bengaluru · Class of 2029</strong></p>
 
 </td>
 </tr>
