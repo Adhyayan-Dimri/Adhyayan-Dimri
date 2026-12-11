@@ -1,111 +1,101 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="480" height="482" viewBox="0 0 480 482" role="img" aria-label="Neofetch profile info card">
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="500" viewBox="0 0 880 500" role="img" aria-labelledby="title desc">
+  <title id="title">Adhyayan Dimri — profile terminal</title>
+  <desc id="desc">Neofetch-inspired dashboard showing profile, engineering toolkit, and selected AI systems.</desc>
+  <defs>
+    <linearGradient id="signal" x1="0" x2="1"><stop stop-color="#39d353"/><stop offset=".52" stop-color="#59dce3"/><stop offset="1" stop-color="#bc8cff"/></linearGradient>
+    <radialGradient id="ambient"><stop stop-color="#39d353" stop-opacity=".12"/><stop offset="1" stop-color="#39d353" stop-opacity="0"/></radialGradient>
+  </defs>
   <style>
-    .line, .cursor, .badge, .sec-title {
-      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
-    }
-    .line {
-      font-size: 11.5px;
-      opacity: 0;
-      animation: fadeLine 240ms ease-out forwards;
-    }
-    .header {
-      font-size: 14.5px;
-      font-weight: 700;
-      fill: #39d353;
-    }
-    .badge {
-      font-size: 10.5px;
-      fill: #e6edf3;
-    }
-    .sec-title {
-      font-size: 10px;
-      font-weight: 700;
-      letter-spacing: 1px;
-      fill: #8b949e;
-    }
-    .accent     { fill: #39d353; font-weight: 700; }
-    .muted      { fill: #8b949e; }
-    .sep        { fill: #30363d; }
-    .key        { fill: #58a6ff; font-weight: 600; }
-    .key-purple { fill: #bc8cff; font-weight: 600; }
-    .val        { fill: #e6edf3; }
-    .swatches {
-      opacity: 0;
-      animation: fadeLine 260ms ease-out forwards;
-      animation-delay: 1200ms;
-    }
-    .cursor {
-      font-size: 11.5px;
-      fill: #39d353;
-      opacity: 0;
-      animation: blink 1s step-end infinite;
-      animation-delay: 1300ms;
-    }
-    @keyframes fadeLine {
-      from { opacity: 0; transform: translateY(4px); }
-      to   { opacity: 1; transform: translateY(0); }
-    }
-    @keyframes blink {
-      0%, 49% { opacity: 1; }
-      50%, 100% { opacity: 0; }
-    }
+    text { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace; }
+    .prompt { font-size:11px; fill:#8b949e; }
+    .accent { fill:#39d353; font-weight:700; }
+    .name { font-family:Arial,Helvetica,sans-serif; font-weight:700; font-size:30px; letter-spacing:-.8px; fill:#e6edf3; }
+    .subtitle { font-size:10px; letter-spacing:1.4px; fill:#8b949e; }
+    .micro,.footer-label { font-size:9px; letter-spacing:1.25px; fill:#8b949e; }
+    .loop-label { font-size:9px; letter-spacing:1px; fill:#e6edf3; }
+    .badge { font-size:10px; fill:#e6edf3; }
+    .panel { fill:#161b22; stroke:#30363d; }
+    .index { font-size:10px; fill:#39d353; font-weight:700; }
+    .section-title { font-size:10px; fill:#e6edf3; font-weight:700; letter-spacing:1px; }
+    .rule { stroke:#30363d; stroke-width:1; }
+    .dash-rule { stroke:#30363d; stroke-width:1; stroke-dasharray:2 4; opacity:.7; }
+    .key { font-size:9px; fill:#58a6ff; font-weight:700; letter-spacing:.5px; }
+    .value { font-size:10px; fill:#e6edf3; }
+    .build-name { font-size:11px; fill:#e6edf3; font-weight:700; letter-spacing:.8px; }
+    .build-desc { font-size:10px; fill:#8b949e; }
+    .footer-value { font-size:9px; fill:#e6edf3; letter-spacing:.6px; }
+    .node { transform-box:fill-box; transform-origin:center; animation:pulse 2.4s ease-in-out infinite; }
+    .build-marker,.build-name,.build-desc,.value { opacity:0; animation:appear 280ms ease-out forwards; }
+    .cursor { fill:#39d353; animation:blink 1s step-end infinite; }
+    @keyframes appear { from { opacity:0; transform:translateY(3px); } to { opacity:1; transform:translateY(0); } }
+    @keyframes blink { 0%,49% { opacity:1; } 50%,100% { opacity:0; } }
+    @keyframes pulse { 0%,100% { opacity:1; } 50% { opacity:.55; } }
   </style>
-  <rect x="0.5" y="0.5" width="479" height="481" rx="12" fill="#0d1117" stroke="#30363d"/>
-  <path d="M1 12 A11 11 0 0 1 12 1 H468 A11 11 0 0 1 479 12 V34 H1 Z" fill="#161b22"/>
-  <line x1="1" y1="34" x2="479" y2="34" stroke="#30363d"/>
+  <rect x="0.5" y="0.5" width="879" height="499" rx="12" fill="#0d1117" stroke="#30363d"/>
+  <path d="M1 12 A11 11 0 0 1 12 1 H868 A11 11 0 0 1 879 12 V34 H1 Z" fill="#161b22"/>
+  <line x1="1" y1="34" x2="879" y2="34" stroke="#30363d"/>
   <circle cx="20" cy="17.5" r="5" fill="#ff5f56"/>
   <circle cx="36" cy="17.5" r="5" fill="#ffbd2e"/>
   <circle cx="52" cy="17.5" r="5" fill="#27c93f"/>
-  <text class="line" x="20" y="58" style="animation-delay:0ms"><tspan class="accent">❯</tspan> <tspan class="muted">adhyayan@mit-blr:~$ neofetch --profile</tspan></text>
-  <text class="line header" x="20" y="82" style="animation-delay:90ms">Adhyayan Dimri</text>
-  <g class="line" style="animation-delay:90ms"><rect x="305" y="69" width="155" height="18" rx="9" fill="#161b22" stroke="#30363d"/><circle cx="316" cy="78" r="3" fill="#39d353"/><text class="badge" x="324" y="82">B.Tech CSE &#x27;29</text></g>
-  <line class="line" x1="20" y1="94" x2="460" y2="94" stroke="#30363d" style="animation-delay:160ms"/>
-  <text class="line sec-title" x="20" y="114" style="animation-delay:230ms">▸ PROFILE</text>
-  <text class="line" x="20" y="132" style="animation-delay:295ms"><tspan class="key">Now</tspan></text>
-  <text class="line sep" x="96" y="132" style="animation-delay:295ms">│</text>
-  <text class="line val" x="110" y="132" style="animation-delay:295ms">AI Dev Intern @ Internloom</text>
-  <text class="line" x="20" y="152" style="animation-delay:360ms"><tspan class="key">Campus</tspan></text>
-  <text class="line sep" x="96" y="152" style="animation-delay:360ms">│</text>
-  <text class="line val" x="110" y="152" style="animation-delay:360ms">Google Student Ambassador &#x27;26</text>
-  <text class="line" x="20" y="172" style="animation-delay:425ms"><tspan class="key">Degree</tspan></text>
-  <text class="line sep" x="96" y="172" style="animation-delay:425ms">│</text>
-  <text class="line val" x="110" y="172" style="animation-delay:425ms">CSE · MIT Bengaluru &#x27;29</text>
-  <text class="line" x="20" y="192" style="animation-delay:490ms"><tspan class="key">Awards</tspan></text>
-  <text class="line sep" x="96" y="192" style="animation-delay:490ms">│</text>
-  <text class="line val" x="110" y="192" style="animation-delay:490ms">2x National Hackathon Finalist</text>
-  <line class="line" x1="20" y1="218" x2="460" y2="218" stroke="#30363d" stroke-opacity="0.45" stroke-dasharray="3 3" style="animation-delay:555ms"/>
-  <text class="line sec-title" x="20" y="234" style="animation-delay:555ms">▸ STACK</text>
-  <text class="line" x="20" y="252" style="animation-delay:620ms"><tspan class="key">Langs</tspan></text>
-  <text class="line sep" x="96" y="252" style="animation-delay:620ms">│</text>
-  <text class="line val" x="110" y="252" style="animation-delay:620ms">Python · Java · C · JS · SQL · Swift</text>
-  <text class="line" x="20" y="272" style="animation-delay:685ms"><tspan class="key">AI/ML</tspan></text>
-  <text class="line sep" x="96" y="272" style="animation-delay:685ms">│</text>
-  <text class="line val" x="110" y="272" style="animation-delay:685ms">PyTorch · TF · YOLO · RAG · PennyLane</text>
-  <text class="line" x="20" y="292" style="animation-delay:750ms"><tspan class="key">Infra</tspan></text>
-  <text class="line sep" x="96" y="292" style="animation-delay:750ms">│</text>
-  <text class="line val" x="110" y="292" style="animation-delay:750ms">FastAPI · React · Node · Docker · K8s</text>
-  <line class="line" x1="20" y1="318" x2="460" y2="318" stroke="#30363d" stroke-opacity="0.45" stroke-dasharray="3 3" style="animation-delay:815ms"/>
-  <text class="line sec-title" x="20" y="334" style="animation-delay:815ms">▸ SHIPPED</text>
-  <text class="line" x="20" y="352" style="animation-delay:880ms"><tspan class="key-purple">Ocula</tspan></text>
-  <text class="line sep" x="96" y="352" style="animation-delay:880ms">│</text>
-  <text class="line val" x="110" y="352" style="animation-delay:880ms">98% fewer VLM activations</text>
-  <text class="line" x="20" y="372" style="animation-delay:945ms"><tspan class="key-purple">QSVM-Dx</tspan></text>
-  <text class="line sep" x="96" y="372" style="animation-delay:945ms">│</text>
-  <text class="line val" x="110" y="372" style="animation-delay:945ms">Six-qubit MRI classifier</text>
-  <text class="line" x="20" y="392" style="animation-delay:1010ms"><tspan class="key-purple">ChronoOS</tspan></text>
-  <text class="line sep" x="96" y="392" style="animation-delay:1010ms">│</text>
-  <text class="line val" x="110" y="392" style="animation-delay:1010ms">Bedrock · MCP agent</text>
-  <text class="line" x="20" y="412" style="animation-delay:1075ms"><tspan class="key-purple">Dependly</tspan></text>
-  <text class="line sep" x="96" y="412" style="animation-delay:1075ms">│</text>
-  <text class="line val" x="110" y="412" style="animation-delay:1075ms">Supply-chain risk explorer</text>
-  <g class="swatches">
-    <rect x="20" y="436" width="18" height="9" rx="2" fill="#ff5f56"/>
-    <rect x="44" y="436" width="18" height="9" rx="2" fill="#ffbd2e"/>
-    <rect x="68" y="436" width="18" height="9" rx="2" fill="#27c93f"/>
-    <rect x="92" y="436" width="18" height="9" rx="2" fill="#58a6ff"/>
-    <rect x="116" y="436" width="18" height="9" rx="2" fill="#bc8cff"/>
-    <rect x="140" y="436" width="18" height="9" rx="2" fill="#39d353"/>
-    <rect x="164" y="436" width="18" height="9" rx="2" fill="#8b949e"/>
-  </g>
-  <text class="cursor" x="20" y="464">❯ █</text>
+<text class="prompt" x="20" y="57"><tspan class="accent">❯</tspan> adhyayan@mit-blr:~$ neofetch --systems</text>
+<text class="name" x="20" y="103">Adhyayan Dimri</text>
+<text class="subtitle" x="22" y="127">COMPUTER SCIENCE / APPLIED AI / EDGE VISION</text>
+<text class="micro" x="489" y="53">THE BUILD LOOP</text>
+<path d="M497 76 H830" stroke="url(#signal)" stroke-width="2" opacity=".8"/>
+<circle class="node" style="animation-delay:0ms" cx="497" cy="76" r="6" fill="#39d353"/>
+<circle cx="497" cy="76" r="12" fill="none" stroke="#39d353" stroke-opacity=".32"/>
+<text class="loop-label" x="497" y="101" text-anchor="middle">SEE</text>
+<circle class="node" style="animation-delay:140ms" cx="663.5" cy="76" r="6" fill="#59dce3"/>
+<circle cx="663.5" cy="76" r="12" fill="none" stroke="#59dce3" stroke-opacity=".32"/>
+<text class="loop-label" x="663.5" y="101" text-anchor="middle">REASON</text>
+<circle class="node" style="animation-delay:280ms" cx="830" cy="76" r="6" fill="#bc8cff"/>
+<circle cx="830" cy="76" r="12" fill="none" stroke="#bc8cff" stroke-opacity=".32"/>
+<text class="loop-label" x="830" y="101" text-anchor="middle">SHIP</text>
+<rect x="714" y="112" width="146" height="24" rx="12" fill="#161b22" stroke="#30363d"/>
+<circle cx="727" cy="124" r="4" fill="#39d353"/>
+<text class="badge" x="737" y="128">B.TECH CSE · 2029</text>
+<rect class="panel" x="20" y="156" width="407" height="308" rx="11"/>
+<rect class="panel" x="441" y="156" width="419" height="308" rx="11"/>
+<text class="index" x="37" y="185">01</text>
+<text class="section-title" x="64" y="185">PROFILE</text>
+<line class="rule" x1="36" y1="197" x2="411" y2="197"/>
+<text class="key" style="animation-delay:0ms" x="38" y="224">ROLE</text>
+<text class="value" style="animation-delay:35ms" x="132" y="224">AI Dev Intern @ Internloom</text>
+<text class="key" style="animation-delay:65ms" x="38" y="247">COMMUNITY</text>
+<text class="value" style="animation-delay:100ms" x="132" y="247">Google Student Ambassador &#x27;26</text>
+<text class="key" style="animation-delay:130ms" x="38" y="270">EDUCATION</text>
+<text class="value" style="animation-delay:165ms" x="132" y="270">CSE · MIT Bengaluru &#x27;29</text>
+<text class="key" style="animation-delay:195ms" x="38" y="293">RECOGNITION</text>
+<text class="value" style="animation-delay:230ms" x="132" y="293">2x National Hackathon Finalist</text>
+<text class="index" x="37" y="330">02</text>
+<text class="section-title" x="64" y="330">STACK</text>
+<line class="rule" x1="36" y1="342" x2="411" y2="342"/>
+<text class="key" x="38" y="369">LANGUAGES</text>
+<text class="value" x="132" y="369">Python · Java · C · JS · TS · Swift</text>
+<text class="key" x="38" y="394">AI / ML</text>
+<text class="value" x="132" y="394">PyTorch · TensorFlow · YOLO · PennyLane</text>
+<text class="key" x="38" y="419">SYSTEMS</text>
+<text class="value" x="132" y="419">FastAPI · React · MCP · Docker · LanceDB</text>
+<text class="index" x="458" y="185">03</text>
+<text class="section-title" x="485" y="185">SHIPPED</text>
+<text class="micro" x="843" y="185" text-anchor="end">SELECTED SYSTEMS</text>
+<line class="rule" x1="457" y1="197" x2="844" y2="197"/>
+<rect class="build-marker" style="animation-delay:0ms" x="459" y="212" width="3" height="28" rx="1.5" fill="#39d353"/>
+<text class="build-name" style="animation-delay:25ms" x="472" y="224">OCULA</text>
+<text class="build-desc" style="animation-delay:50ms" x="472" y="242">Local vision · 98% VLM activations avoided</text>
+<line class="dash-rule" x1="472" y1="256" x2="843" y2="256"/>
+<rect class="build-marker" style="animation-delay:80ms" x="459" y="266" width="3" height="28" rx="1.5" fill="#59dce3"/>
+<text class="build-name" style="animation-delay:105ms" x="472" y="278">NEURODX</text>
+<text class="build-desc" style="animation-delay:130ms" x="472" y="296">Six-qubit MRI classification pipeline</text>
+<line class="dash-rule" x1="472" y1="310" x2="843" y2="310"/>
+<rect class="build-marker" style="animation-delay:160ms" x="459" y="320" width="3" height="28" rx="1.5" fill="#bc8cff"/>
+<text class="build-name" style="animation-delay:185ms" x="472" y="332">CHRONOOS</text>
+<text class="build-desc" style="animation-delay:210ms" x="472" y="350">Bedrock · MCP · voice telemetry</text>
+<line class="dash-rule" x1="472" y1="364" x2="843" y2="364"/>
+<rect class="build-marker" style="animation-delay:240ms" x="459" y="374" width="3" height="28" rx="1.5" fill="#ffbd2e"/>
+<text class="build-name" style="animation-delay:265ms" x="472" y="386">DEPENDLY</text>
+<text class="build-desc" style="animation-delay:290ms" x="472" y="404">Dependency risk · impact graph</text>
+<text class="footer-label" x="20" y="484">PROFILE BUILD</text>
+<text class="footer-value" x="125" y="484">LOCAL AI · USEFUL SYSTEMS · HONEST EVALUATION</text>
+<circle class="cursor" cx="854" cy="480" r="4"/>
 </svg>

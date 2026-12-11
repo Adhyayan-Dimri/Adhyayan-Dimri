@@ -1,58 +1,88 @@
 <div align="center">
 
-<img src="./assets/hero.svg" alt="Adhyayan Dimri — applied AI, vision systems, and agentic software" width="100%" />
+<img src="./assets/hero.svg" alt="Adhyayan Dimri — building intelligence across applied AI, edge vision, and agent systems" width="100%" />
 
 <br />
 
-[![GitHub](https://img.shields.io/badge/GitHub-Projects-111827?style=flat-square&logo=github)](https://github.com/Adhyayan-Dimri?tab=repositories)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Open-7C3AED?style=flat-square&logo=vercel&logoColor=white)](https://adhyayan-dimri.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Let's%20connect-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/adhyayan-dimri/)
-[![ORCID](https://img.shields.io/badge/ORCID-0009--0003--9275--2815-A6CE39?style=flat-square&logo=orcid&logoColor=white)](https://orcid.org/0009-0003-9275-2815)
+[![GitHub](https://img.shields.io/badge/GitHub-Explore%20my%20work-111827?style=for-the-badge&logo=github)](https://github.com/Adhyayan-Dimri?tab=repositories)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Open%20site-7C3AED?style=for-the-badge&logo=vercel&logoColor=white)](https://adhyayan-dimri.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Let's%20connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/adhyayan-dimri/)
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0003--9275--2815-A6CE39?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0009-0003-9275-2815)
 
 </div>
 
 <br />
 
-## 👋 About me
+## 👋 The short version
 
-I’m **Adhyayan Dimri**, a Computer Science student at **MIT Bengaluru (Class of 2029)**. I’m interested in the space between research and working software: building the model, testing it honestly, and wrapping it in a system people can use.
+I’m **Adhyayan Dimri**, a Computer Science student at **MIT Bengaluru, Class of 2029**. I build applied AI systems from the first model call to the last-mile interface: edge video intelligence, quantum-classical ML, voice agents, and tools that make complex data easier to use.
 
-My projects range from local-first video intelligence and quantum-kernel MRI classification to voice-enabled agents, developer security tools, and data utilities. I like learning across the stack and getting the details right—from how frames enter a pipeline to how a result is explained in the UI.
+My favorite problems sit at the seams: how a model gets its input, when it should run, how to evaluate it without leakage, and how its answer becomes useful to a person.
 
 <div align="center">
 
 <img src="./assets/signals.svg" alt="Two-time national hackathon finalist, Google Student Ambassador 2026, AI Development Intern at Internloom" width="100%" />
 
-<sub><a href="https://github.com/Adhyayan-Dimri/Ocula/blob/main/BENCHMARK_REPORT.md">Open Ocula’s 500-frame benchmark report →</a></sub>
+</div>
+
+## 🖥️ System identity
+
+<div align="center">
+
+<img src="./assets/info-card.svg" alt="Animated neofetch profile dashboard with experience, engineering toolkit, and featured systems" width="100%" />
+
+<br /><br />
+
+<img src="./assets/ascii-portrait.svg" alt="Animated ASCII portrait, rendered from pixels as a terminal character field" width="62%" />
 
 </div>
 
 <br />
 
-<div align="center">
+## 🧭 Experience & recognition
+
 <table>
 <tr>
-<td width="46%" valign="middle" align="center">
-<img src="./assets/ascii-portrait.svg" alt="Animated terminal-style portrait of Adhyayan" width="100%" />
+<td width="50%" valign="top">
+
+### CURRENT ROLE / 2026
+
+## AI Development Intern
+
+**Internloom**
+
 </td>
-<td width="54%" valign="middle" align="center">
-<img src="./assets/info-card.svg" alt="Animated terminal profile card with focus, experience, and flagship builds" width="100%" />
+<td width="50%" valign="top">
+
+### CAMPUS / 2026
+
+## Google Student Ambassador
+
+**Student developer community**
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### PREVIOUS EXPERIENCE
+
+## GEMS Internship
+
+**GMR Engineering & Management Services**
+
+</td>
+<td width="50%" valign="top">
+
+### EDUCATION / '29
+
+## Computer Science
+
+**MIT Bengaluru · B.Tech**
+
 </td>
 </tr>
 </table>
-</div>
-
-<br />
-
-## 💼 Experience & recognition
-
-| When | Experience |
-|---|---|
-| **Now** | **AI Development Intern** at Internloom |
-| **2026** | **Google Student Ambassador** — campus community and developer programs |
-| **Earlier** | **Intern** at GEMS (GMR Engineering & Management Services) |
-| **2029** | **B.Tech Computer Science** at MIT Bengaluru |
-| **Achievement** | **2× National Hackathon Finalist** |
 
 ## 🚀 Featured systems
 
@@ -60,50 +90,67 @@ My projects range from local-first video intelligence and quantum-kernel MRI cla
 <tr>
 <td width="50%" valign="top">
 
-### 👁️ 01 / SEE — [Ocula](https://github.com/Adhyayan-Dimri/Ocula)
+### 👁️ 01 · OCULA / PERCEIVE
 
-**Video intelligence designed to run locally.** Ocula ingests camera streams and recordings, tracks objects, applies explainable event rules, and asks a quantized vision-language model to verify only candidate incidents. A grounded RAG assistant can answer timestamp and semantic questions over the footage; event tracks also power Parquet heatmaps without rerunning inference.
+## [Ocula](https://github.com/Adhyayan-Dimri/Ocula)
 
-On a 500-frame Apple Silicon run, the early-exit cascade avoided **98% of VLM activations** and sustained **28.4 FPS**. [Read the benchmark →](https://github.com/Adhyayan-Dimri/Ocula/blob/main/BENCHMARK_REPORT.md)
+**A local-first video intelligence system.** Ocula turns live streams and recordings into searchable events using open-source models and zero API keys. YOLO11 and ByteTrack handle perception; an explainable rules engine filters routine footage; a 4-bit vision-language model verifies only candidate incidents. A grounded RAG assistant can answer timestamp and semantic questions, while Parquet tracks power heatmaps without running inference again.
 
-`YOLO11` `ByteTrack` `FastAPI` `LanceDB` `Parquet`
+**Benchmark signal:** 98% of VLM activations avoided · 28.4 FPS sustained · 500-frame Apple Silicon run. [Read the report →](https://github.com/Adhyayan-Dimri/Ocula/blob/main/BENCHMARK_REPORT.md)
 
-[Explore the pipeline →](https://github.com/Adhyayan-Dimri/Ocula)
+`Python` `YOLO11` `ByteTrack` `FastAPI` `LanceDB` `Parquet`
+
+[Open the repository →](https://github.com/Adhyayan-Dimri/Ocula)
 
 </td>
 <td width="50%" valign="top">
 
-### 🧠 02 / CLASSIFY — [QSVM NeuroDx](https://github.com/Adhyayan-Dimri/QSVM_NeuroDx)
+### 🧠 02 · QSVM NEURODX / CLASSIFY
 
-**A classical-to-quantum MRI classification experiment.** Fine-tuned VGG16 extracts image features, a leakage-aware preprocessing pipeline reduces them, and a six-qubit PennyLane kernel feeds four one-vs-rest SVM classifiers. The React dashboard provides confidence-scored results, model insights, scan history, and PDF/DICOM report exports.
+## [QSVM NeuroDx](https://github.com/Adhyayan-Dimri/QSVM_NeuroDx)
 
-This is a research preview, not a clinical diagnostic tool. The repo includes a mock inference fallback so the interface can still be explored without trained model artifacts.
+**MRI classification through a classical-to-quantum pipeline.** Fine-tuned VGG16 extracts features; leakage-aware reduction prepares them for a six-qubit PennyLane quantum kernel; one-vs-rest SVMs classify four MRI categories. A React dashboard provides confidence-scored results, model insights, scan history, and PDF/DICOM exports.
 
-`VGG16` `PennyLane` `FastAPI` `React` `DICOM`
+This is a research preview, not a clinical diagnostic tool. The interface can also run with mock inference when trained model artifacts are absent.
+
+`TensorFlow` `PennyLane` `FastAPI` `React` `MongoDB` `DICOM`
 
 [Trace the model path →](https://github.com/Adhyayan-Dimri/QSVM_NeuroDx)
 
 </td>
 </tr>
+</table>
+
+<div align="center">
+
+<img src="./assets/ocula-pipeline.svg" alt="Ocula: capture, track, screen with rules, selectively verify, and search with grounded RAG" width="100%" />
+
+</div>
+
+<table>
 <tr>
 <td width="50%" valign="top">
 
-### ✨ 03 / ACT — [ChronoOS](https://github.com/Adhyayan-Dimri/ChronoOS)
+### 🎙️ 03 · CHRONOOS / ACT
 
-**An executive chief-of-staff agent.** ChronoOS combines multi-turn Alexa+ voice telemetry with Amazon Bedrock and MCP tools, presented through a Raycast-inspired orchestration interface. The focus is on connecting voice, context, and tools into a coherent assistant workflow.
+## [ChronoOS](https://github.com/Adhyayan-Dimri/ChronoOS)
 
-`Amazon Bedrock` `MCP` `Python`
+**An executive chief-of-staff agent.** Multi-turn Alexa+ voice telemetry connects to Amazon Bedrock and MCP tools in a Raycast-inspired orchestration interface. The project explores how voice, context, and tool use can work together as an assistant workflow.
+
+`Python` `Amazon Bedrock` `MCP 2.0` `Voice telemetry`
 
 [Explore ChronoOS →](https://github.com/Adhyayan-Dimri/ChronoOS)
 
 </td>
 <td width="50%" valign="top">
 
-### 🛡️ 04 / SECURE — [Dependly](https://github.com/Adhyayan-Dimri/Dependly)
+### 🛡️ 04 · DEPENDLY / SECURE
 
-**Make dependency risk easier to reason about.** Dependly maps transitive exposure and downstream blast radius so teams can see how a vulnerable package propagates through a project, then surface one-click remediation options.
+## [Dependly](https://github.com/Adhyayan-Dimri/Dependly)
 
-`TypeScript` `Supply-chain security`
+**Supply-chain risk, made explorable.** Dependly maps transitive dependency exposure and downstream blast radius, helping teams trace how a vulnerable package can propagate and surface targeted remediation options.
+
+`TypeScript` `Dependency graphs` `CVE impact`
 
 [Explore Dependly →](https://github.com/Adhyayan-Dimri/Dependly)
 
@@ -111,50 +158,111 @@ This is a research preview, not a clinical diagnostic tool. The repo includes a 
 </tr>
 </table>
 
-<br />
+<div align="center">
+
+<img src="./assets/qsvm-pipeline.svg" alt="MRI scan to VGG16 features, dimensionality reduction, quantum kernel, SVM classification, and dashboard" width="100%" />
+
+</div>
 
 ## 🧪 More things I’ve built
 
-| Project | What I built |
-|---|---|
-| [Agentic Honeypot](https://github.com/Adhyayan-Dimri/agenticHoneypot) | An autonomous scam-analysis agent that detects suspicious messages, engages through a believable persona, and extracts indicators such as payment handles and phishing links. |
-| [Power Load Forecasting](https://github.com/Adhyayan-Dimri/PowerConsumption_Prediction) | Context-aware 15-minute electricity forecasts using separate XGBoost models by season, time of day, and weekday/weekend, with Optuna tuning and formatted Excel output. |
-| [FormFlow](https://github.com/Adhyayan-Dimri/FormFlow) | A full-stack AI form builder with shareable forms, email-gated responses, and intelligent summaries. |
-| [SheetFusion](https://github.com/Adhyayan-Dimri/SheetFusion) | A privacy-focused spreadsheet merger that joins Excel/CSV files in memory without a database or disk writes. |
-| [OccasionDesk](https://github.com/Adhyayan-Dimri/OccasionDesk) | Automates birthday and anniversary cards from Excel rosters, with personalized AI backgrounds or reusable templates. |
-| [DSA](https://github.com/Adhyayan-Dimri/DSA) | A growing collection of data structures and LeetCode practice in Java. |
+<table>
+<tr>
+<td width="50%" valign="top">
 
-## The toolkit
+### ⚡ [Power Load Forecasting](https://github.com/Adhyayan-Dimri/PowerConsumption_Prediction)
+
+15-minute electricity forecasts from separate XGBoost models by season, time of day, and day type. Optuna tunes the models; results are exported to formatted Excel workbooks.
+
+`Python` `XGBoost` `Optuna` `Time series`
+
+</td>
+<td width="50%" valign="top">
+
+### 📝 [FormFlow](https://github.com/Adhyayan-Dimri/FormFlow)
+
+A full-stack AI form builder with shareable forms, email-gated responses, and intelligent response summaries.
+
+`React` `FastAPI` `SQLite` `AI`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 📊 [SheetFusion](https://github.com/Adhyayan-Dimri/SheetFusion)
+
+A privacy-focused Excel/CSV merger. Matching and merging happen in memory, without a database or file writes.
+
+`JavaScript` `Node.js` `Express` `Privacy-first`
+
+</td>
+<td width="50%" valign="top">
+
+### 🎂 [OccasionDesk](https://github.com/Adhyayan-Dimri/OccasionDesk)
+
+Reads event rosters and automates personalized birthday and anniversary cards using AI backgrounds or reusable templates.
+
+`Python` `FastAPI` `Excel` `Brevo API`
+
+</td>
+</tr>
+</table>
 
 <div align="center">
-<img src="https://skillicons.dev/icons?i=python,java,c,javascript,typescript,swift,pytorch,tensorflow,fastapi,react,nodejs,docker,kubernetes,aws,git&perline=8" alt="Languages, machine learning, web, cloud, and engineering tools" />
+
+### Also in the lab: [DSA](https://github.com/Adhyayan-Dimri/DSA) · data structures and LeetCode practice in Java
+
 </div>
 
-**ML & data:** YOLO · XGBoost · Optuna · PennyLane · RAG · LanceDB · Parquet  
-**Build & ship:** FastAPI · React · Node.js · Docker · Kubernetes · MCP
+## 🧰 Toolkit
 
-## 🧭 What I’m exploring
+<div align="center">
 
-- **Applied ML:** evaluating models beyond a single accuracy number and making inference practical on modest hardware.
-- **Computer vision:** multi-stage perception, tracking, event detection, and grounded search over video.
-- **Agent systems:** connecting tool use, context, and voice into assistants that complete useful workflows.
-- **Quantum ML:** experimenting with quantum kernels as part of classical machine-learning pipelines.
-- **Product engineering:** APIs, data handling, dashboards, and reports that make an ML system understandable.
+<img src="https://skillicons.dev/icons?i=python,java,c,javascript,typescript,swift,pytorch,tensorflow,fastapi,react,nodejs,docker,kubernetes,aws,git&perline=8" alt="Python, Java, C, JavaScript, TypeScript, Swift, PyTorch, TensorFlow, FastAPI, React, Node.js, Docker, Kubernetes, AWS, Git" />
+
+</div>
+
+| Domain | Tools I’ve used in projects |
+|---|---|
+| **Languages** | Python · Java · C · JavaScript · TypeScript · Swift · SQL |
+| **ML & computer vision** | PyTorch · TensorFlow · YOLO11 · ByteTrack · OpenCV · scikit-learn · XGBoost · Optuna |
+| **Quantum & retrieval** | PennyLane · Quantum kernels · RAG · LanceDB · Parquet |
+| **Application development** | FastAPI · React · Node.js · Tailwind CSS · WebSockets |
+| **Data & infrastructure** | SQLite · MongoDB · Docker · Kubernetes · AWS Bedrock · MCP · Git |
+
+## 🧠 How I like to build
+
+**Measure before optimizing.** Keep evaluation honest and compare changes against a baseline.  
+**Use the expensive model selectively.** Let fast, explainable stages filter what needs deeper reasoning.  
+**Make the result inspectable.** Pair model outputs with confidence, provenance, useful reports, and a clear UI.  
+**Ship the whole path.** Data ingestion, APIs, persistence, interfaces, and deployment all matter.
+
+## 🔭 What I’m exploring
+
+- Practical edge inference and resource-aware computer vision
+- Better evaluation and calibration for applied ML systems
+- Agent workflows that combine voice, context, and reliable tool calls
+- Quantum kernels as components in classical machine-learning pipelines
 
 ### Ask me about
 
-Computer vision pipelines · PennyLane and quantum kernels · MCP agents · FastAPI/React integration · ML evaluation
+Vision systems · YOLO and tracking · PennyLane and quantum kernels · MCP agents · FastAPI/React integration · ML evaluation
 
-## 📫 Connect
+## 📡 Activity
 
-I’m open to collaborating on applied AI, edge inference, and agentic systems. Reach me through [LinkedIn](https://www.linkedin.com/in/adhyayan-dimri/) or [explore all my repositories](https://github.com/Adhyayan-Dimri?tab=repositories).
+<div align="center">
+
+<img src="./assets/contrib-heatmap.svg" alt="Animated GitHub contribution heatmap" width="100%" />
+
+</div>
+
+## 📫 Let’s connect
+
+Interested in applied AI, edge ML, or agent systems? [Connect on LinkedIn](https://www.linkedin.com/in/adhyayan-dimri/) · [See all repositories](https://github.com/Adhyayan-Dimri?tab=repositories) · [Visit my portfolio](https://adhyayan-dimri.vercel.app/)
 
 <div align="center">
 
 ### Build the whole system. Make every part count.
-
-<br />
-
-<img src="./assets/contrib-heatmap.svg" alt="GitHub contribution activity" width="100%" />
 
 </div>

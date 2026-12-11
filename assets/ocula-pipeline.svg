@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-labelledby="title desc">
+  <title id="title">Ocula's video intelligence pipeline</title>
+  <desc id="desc">Five stages: capture, track objects, filter events with explainable rules, selectively verify incidents with a vision-language model, and search through grounded RAG.</desc>
+  <defs>
+    <linearGradient id="flow" x1="0" x2="1"><stop stop-color="#b9fa66"/><stop offset=".5" stop-color="#50d9d1"/><stop offset="1" stop-color="#c28cff"/></linearGradient>
+    <linearGradient id="tile" y1="0" y2="1"><stop stop-color="#18253a"/><stop offset="1" stop-color="#0c131f"/></linearGradient>
+  </defs>
+  <rect x="1" y="1" width="1198" height="258" rx="18" fill="#090e17" stroke="#34445b"/>
+  <path d="M20 2h1160a18 18 0 0 1 18 18v3H2v-3A18 18 0 0 1 20 2z" fill="url(#flow)"/>
+  <text x="28" y="43" fill="#93a2b9" font-family="monospace" font-size="11" letter-spacing="2.4">OCULA  /  FIVE-STAGE EARLY-EXIT CASCADE</text>
+  <path d="M104 113H1094" stroke="url(#flow)" stroke-width="2" opacity=".65"/>
+  <g font-family="monospace">
+    <g transform="translate(28 60)">
+      <rect width="214" height="112" rx="10" fill="url(#tile)" stroke="#3b4d62"/><circle cx="22" cy="23" r="5" fill="#b9fa66"/>
+      <text x="16" y="55" fill="#b9fa66" font-size="10">01 / INPUT</text><text x="16" y="79" fill="#f2f6ff" font-size="15" font-weight="700">CAPTURE</text><text x="16" y="99" fill="#8796ad" font-size="9">CAMERA · RTSP · MP4</text>
+    </g>
+    <g transform="translate(260 60)">
+      <rect width="214" height="112" rx="10" fill="url(#tile)" stroke="#3b4d62"/><circle cx="22" cy="23" r="5" fill="#8ee9b7"/>
+      <text x="16" y="55" fill="#8ee9b7" font-size="10">02 / TRACK</text><text x="16" y="79" fill="#f2f6ff" font-size="15" font-weight="700">PERCEIVE</text><text x="16" y="99" fill="#8796ad" font-size="9">YOLO11 · BYTETRACK</text>
+    </g>
+    <g transform="translate(492 60)">
+      <rect width="214" height="112" rx="10" fill="url(#tile)" stroke="#3b4d62"/><circle cx="22" cy="23" r="5" fill="#59dce3"/>
+      <text x="16" y="55" fill="#59dce3" font-size="10">03 / FILTER</text><text x="16" y="79" fill="#f2f6ff" font-size="15" font-weight="700">SCREEN</text><text x="16" y="99" fill="#8796ad" font-size="9">EXPLAINABLE RULES</text>
+    </g>
+    <g transform="translate(724 60)">
+      <rect width="214" height="112" rx="10" fill="url(#tile)" stroke="#3b4d62"/><circle cx="22" cy="23" r="5" fill="#8fc8ff"/>
+      <text x="16" y="55" fill="#8fc8ff" font-size="10">04 / VERIFY</text><text x="16" y="79" fill="#f2f6ff" font-size="15" font-weight="700">SELECTIVE VLM</text><text x="16" y="99" fill="#8796ad" font-size="9">4-BIT · CANDIDATE ONLY</text>
+    </g>
+    <g transform="translate(956 60)">
+      <rect width="214" height="112" rx="10" fill="url(#tile)" stroke="#3b4d62"/><circle cx="22" cy="23" r="5" fill="#c28cff"/>
+      <text x="16" y="55" fill="#c28cff" font-size="10">05 / SEARCH</text><text x="16" y="79" fill="#f2f6ff" font-size="15" font-weight="700">GROUNDED RAG</text><text x="16" y="99" fill="#8796ad" font-size="9">LANCEDB · TIMELINES</text>
+    </g>
+  </g>
+  <g font-family="monospace" text-anchor="middle">
+    <text x="212" y="222" fill="#b9fa66" font-size="19" font-weight="700">98%</text><text x="212" y="241" fill="#8796ad" font-size="9">VLM ACTIVATIONS AVOIDED</text>
+    <text x="600" y="222" fill="#59dce3" font-size="19" font-weight="700">28.4 FPS</text><text x="600" y="241" fill="#8796ad" font-size="9">SUSTAINED THROUGHPUT</text>
+    <text x="988" y="222" fill="#c28cff" font-size="19" font-weight="700">500 FRAMES</text><text x="988" y="241" fill="#8796ad" font-size="9">APPLE SILICON BENCHMARK</text>
+  </g>
+</svg>

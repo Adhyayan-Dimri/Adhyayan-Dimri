@@ -23,38 +23,39 @@
     "columns": 104,
     "charset": " .,:;-=+*#%@",
     "invert": false,
-    "row_delay_ms": 16,
-    "font_size": 6.5
+    "row_delay_ms": 12,
+    "font_size": 7.6
   },
   "info_card": {
-    "prompt": "adhyayan@mit-blr:~$ neofetch --profile",
+    "prompt": "adhyayan@mit-blr:~$ neofetch --systems",
     "header": "Adhyayan Dimri",
-    "badge": "B.Tech CSE '29",
+    "badge": "B.TECH CSE · 2029",
+    "subtitle": "COMPUTER SCIENCE / APPLIED AI / EDGE VISION",
     "sections": [
       {
         "title": "PROFILE",
         "items": [
-          {"key": "Now", "value": "AI Dev Intern @ Internloom"},
-          {"key": "Campus", "value": "Google Student Ambassador '26"},
-          {"key": "Degree", "value": "CSE · MIT Bengaluru '29"},
-          {"key": "Awards", "value": "2x National Hackathon Finalist"}
+          {"key": "ROLE", "value": "AI Dev Intern @ Internloom"},
+          {"key": "COMMUNITY", "value": "Google Student Ambassador '26"},
+          {"key": "EDUCATION", "value": "CSE · MIT Bengaluru '29"},
+          {"key": "RECOGNITION", "value": "2x National Hackathon Finalist"}
         ]
       },
       {
         "title": "STACK",
         "items": [
-          {"key": "Langs", "value": "Python · Java · C · JS · SQL · Swift"},
-          {"key": "AI/ML", "value": "PyTorch · TF · YOLO · RAG · PennyLane"},
-          {"key": "Infra", "value": "FastAPI · React · Node · Docker · K8s"}
+          {"key": "LANGUAGES", "value": "Python · Java · C · JS · TS · Swift"},
+          {"key": "AI / ML", "value": "PyTorch · TensorFlow · YOLO · PennyLane"},
+          {"key": "SYSTEMS", "value": "FastAPI · React · MCP · Docker · LanceDB"}
         ]
       },
       {
         "title": "SHIPPED",
         "items": [
-          {"key": "Ocula", "value": "98% fewer VLM activations"},
-          {"key": "QSVM-Dx", "value": "Six-qubit MRI classifier"},
-          {"key": "ChronoOS", "value": "Bedrock · MCP agent"},
-          {"key": "Dependly", "value": "Supply-chain risk explorer"}
+          {"key": "OCULA", "value": "Local vision · 98% VLM activations avoided"},
+          {"key": "NEURODX", "value": "Six-qubit MRI classification pipeline"},
+          {"key": "CHRONOOS", "value": "Bedrock · MCP · voice telemetry"},
+          {"key": "DEPENDLY", "value": "Dependency risk · impact graph"}
         ]
       }
     ]

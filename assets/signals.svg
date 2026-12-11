@@ -1,40 +1,52 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="198" viewBox="0 0 1200 198" role="img" aria-labelledby="title desc">
-  <title id="title">Career highlights</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="230" viewBox="0 0 1200 230" role="img" aria-labelledby="title desc">
+  <title id="title">Milestones, community, and experience</title>
   <desc id="desc">Two-time national hackathon finalist, Google Student Ambassador 2026, and AI development intern at Internloom.</desc>
   <defs>
-    <linearGradient id="line" x1="0" x2="1">
-      <stop stop-color="#39d353"/><stop offset=".52" stop-color="#59dce3"/><stop offset="1" stop-color="#c28cff"/>
+    <linearGradient id="beam" x1="0" x2="1">
+      <stop stop-color="#b9fa66"/><stop offset=".5" stop-color="#50d9d1"/><stop offset="1" stop-color="#c28cff"/>
     </linearGradient>
-    <linearGradient id="tile" y1="0" y2="1">
-      <stop stop-color="#172238"/><stop offset="1" stop-color="#101621"/>
+    <linearGradient id="card" y1="0" y2="1">
+      <stop stop-color="#17243a"/><stop offset="1" stop-color="#0d131f"/>
     </linearGradient>
+    <radialGradient id="shine">
+      <stop stop-color="#ffffff" stop-opacity=".13"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
   </defs>
-  <rect x="1" y="1" width="1198" height="196" rx="18" fill="#0b1019" stroke="#2e3b50"/>
-  <path d="M19 2h1162a17 17 0 0 1 17 17v3H2v-3A17 17 0 0 1 19 2z" fill="url(#line)" opacity=".9"/>
-  <text x="28" y="48" fill="#7e8ca4" font-family="monospace" font-size="12" letter-spacing="2.4">MILESTONES &amp; ROLES</text>
-  <g transform="translate(28 65)">
-    <rect width="356" height="108" rx="10" fill="url(#tile)" stroke="#354459"/>
-    <circle cx="28" cy="29" r="5" fill="#39d353"/>
-    <text x="20" y="82" fill="#39d353" font-family="Arial, Helvetica, sans-serif" font-size="49" font-weight="700" letter-spacing="-2">2×</text>
-    <text x="112" y="45" fill="#eef4ff" font-family="monospace" font-size="14" font-weight="700">NATIONAL</text>
-    <text x="112" y="66" fill="#eef4ff" font-family="monospace" font-size="14" font-weight="700">HACKATHON</text>
-    <text x="112" y="87" fill="#a7b5cb" font-family="monospace" font-size="12">FINALIST</text>
+  <rect x="1" y="1" width="1198" height="228" rx="20" fill="#090e17" stroke="#34445b"/>
+  <path d="M21 2h1158a19 19 0 0 1 19 19v3H2v-3A19 19 0 0 1 21 2z" fill="url(#beam)"/>
+  <text x="28" y="48" fill="#8d9bb2" font-family="monospace" font-size="11" letter-spacing="2.8">RECOGNITION  /  COMMUNITY  /  EXPERIENCE</text>
+  <g transform="translate(28 64)">
+    <rect width="356" height="140" rx="12" fill="url(#card)" stroke="#40516a"/>
+    <rect width="356" height="140" rx="12" fill="url(#shine)"/>
+    <rect x="0" width="3" height="140" rx="2" fill="#b9fa66"/>
+    <circle cx="25" cy="25" r="5" fill="#b9fa66"/>
+    <text x="20" y="104" fill="#b9fa66" font-family="Arial,Helvetica,sans-serif" font-size="60" font-weight="700" letter-spacing="-4">2×</text>
+    <text x="125" y="52" fill="#f2f6ff" font-family="monospace" font-size="14" font-weight="700" letter-spacing=".7">NATIONAL</text>
+    <text x="125" y="73" fill="#f2f6ff" font-family="monospace" font-size="14" font-weight="700" letter-spacing=".7">HACKATHON</text>
+    <text x="125" y="94" fill="#f2f6ff" font-family="monospace" font-size="14" font-weight="700" letter-spacing=".7">FINALIST</text>
+    <text x="125" y="119" fill="#8190a8" font-family="monospace" font-size="9" letter-spacing="1.2">NATIONAL COMPETITIONS</text>
   </g>
-  <g transform="translate(422 65)">
-    <rect width="356" height="108" rx="10" fill="url(#tile)" stroke="#354459"/>
-    <circle cx="28" cy="29" r="5" fill="#59dce3"/>
-    <text x="20" y="78" fill="#59dce3" font-family="Arial, Helvetica, sans-serif" font-size="38" font-weight="700" letter-spacing="-2">'26</text>
-    <text x="111" y="45" fill="#eef4ff" font-family="monospace" font-size="14" font-weight="700">GOOGLE STUDENT</text>
-    <text x="111" y="66" fill="#eef4ff" font-family="monospace" font-size="14" font-weight="700">AMBASSADOR</text>
-    <text x="111" y="87" fill="#a7b5cb" font-family="monospace" font-size="12">CAMPUS COMMUNITY</text>
+  <g transform="translate(422 64)">
+    <rect width="356" height="140" rx="12" fill="url(#card)" stroke="#40516a"/>
+    <rect width="356" height="140" rx="12" fill="url(#shine)"/>
+    <rect x="0" width="3" height="140" rx="2" fill="#50d9d1"/>
+    <circle cx="25" cy="25" r="5" fill="#50d9d1"/>
+    <text x="20" y="98" fill="#50d9d1" font-family="Arial,Helvetica,sans-serif" font-size="47" font-weight="700" letter-spacing="-3">'26</text>
+    <text x="125" y="52" fill="#f2f6ff" font-family="monospace" font-size="14" font-weight="700" letter-spacing=".6">GOOGLE STUDENT</text>
+    <text x="125" y="73" fill="#f2f6ff" font-family="monospace" font-size="14" font-weight="700" letter-spacing=".6">AMBASSADOR</text>
+    <text x="125" y="104" fill="#8190a8" font-family="monospace" font-size="9" letter-spacing="1.2">CAMPUS COMMUNITY</text>
+    <path d="M318 28h15m-7.5-7.5v15" stroke="#50d9d1" stroke-width="1.5" opacity=".65"/>
   </g>
-  <g transform="translate(816 65)">
-    <rect width="356" height="108" rx="10" fill="url(#tile)" stroke="#354459"/>
-    <circle cx="28" cy="29" r="5" fill="#c28cff"/>
-    <text x="20" y="78" fill="#c28cff" font-family="Arial, Helvetica, sans-serif" font-size="39" font-weight="700" letter-spacing="-2">AI</text>
-    <text x="101" y="45" fill="#eef4ff" font-family="monospace" font-size="14" font-weight="700">DEVELOPMENT</text>
-    <text x="101" y="66" fill="#eef4ff" font-family="monospace" font-size="14" font-weight="700">INTERN</text>
-    <text x="101" y="87" fill="#a7b5cb" font-family="monospace" font-size="12">INTERNLOOM</text>
+  <g transform="translate(816 64)">
+    <rect width="356" height="140" rx="12" fill="url(#card)" stroke="#40516a"/>
+    <rect width="356" height="140" rx="12" fill="url(#shine)"/>
+    <rect x="0" width="3" height="140" rx="2" fill="#c28cff"/>
+    <circle cx="25" cy="25" r="5" fill="#c28cff"/>
+    <text x="20" y="98" fill="#c28cff" font-family="Arial,Helvetica,sans-serif" font-size="47" font-weight="700" letter-spacing="-3">AI</text>
+    <text x="112" y="52" fill="#f2f6ff" font-family="monospace" font-size="14" font-weight="700" letter-spacing=".6">DEVELOPMENT</text>
+    <text x="112" y="73" fill="#f2f6ff" font-family="monospace" font-size="14" font-weight="700" letter-spacing=".6">INTERN</text>
+    <text x="112" y="104" fill="#8190a8" font-family="monospace" font-size="10" letter-spacing="1.4">INTERNLOOM</text>
+    <path d="M316 22h17v17h-17z" fill="none" stroke="#c28cff" stroke-opacity=".65"/>
+    <path d="M321 31h7m-3.5-3.5v7" stroke="#c28cff" stroke-width="1.2"/>
   </g>
-  <text x="1171" y="190" fill="#6d7b92" font-family="monospace" font-size="9" text-anchor="end">COMPUTER SCIENCE · MIT BENGALURU · CLASS OF 2029</text>
 </svg>

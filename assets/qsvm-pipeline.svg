@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="230" viewBox="0 0 1200 230" role="img" aria-labelledby="title desc">
+  <title id="title">QSVM NeuroDx classification pipeline</title>
+  <desc id="desc">MRI image, VGG16 feature extraction, leakage-aware dimensionality reduction, six-qubit PennyLane quantum kernel, one-vs-rest SVM, and dashboard reporting.</desc>
+  <defs>
+    <linearGradient id="quantum" x1="0" x2="1"><stop stop-color="#59dce3"/><stop offset=".5" stop-color="#8fc8ff"/><stop offset="1" stop-color="#c28cff"/></linearGradient>
+    <linearGradient id="tile" y1="0" y2="1"><stop stop-color="#18253a"/><stop offset="1" stop-color="#0c131f"/></linearGradient>
+  </defs>
+  <rect x="1" y="1" width="1198" height="228" rx="18" fill="#090e17" stroke="#34445b"/>
+  <path d="M20 2h1160a18 18 0 0 1 18 18v3H2v-3A18 18 0 0 1 20 2z" fill="url(#quantum)"/>
+  <text x="28" y="43" fill="#93a2b9" font-family="monospace" font-size="11" letter-spacing="2.4">QSVM NEURODX  /  CLASSICAL FEATURES → QUANTUM KERNEL</text>
+  <path d="M115 112H1083" stroke="url(#quantum)" stroke-width="2" opacity=".7"/>
+  <g font-family="monospace" text-anchor="middle">
+    <g transform="translate(28 60)"><rect width="170" height="113" rx="10" fill="url(#tile)" stroke="#3b4d62"/><circle cx="85" cy="24" r="5" fill="#59dce3"/><text x="85" y="62" fill="#f2f6ff" font-size="14" font-weight="700">MRI SCAN</text><text x="85" y="86" fill="#8796ad" font-size="9">224 × 224 IMAGE</text><text x="85" y="103" fill="#59dce3" font-size="9">INPUT</text></g>
+    <g transform="translate(226 60)"><rect width="170" height="113" rx="10" fill="url(#tile)" stroke="#3b4d62"/><circle cx="85" cy="24" r="5" fill="#63d9d2"/><text x="85" y="62" fill="#f2f6ff" font-size="14" font-weight="700">VGG16</text><text x="85" y="86" fill="#8796ad" font-size="9">FINE-TUNED FEATURES</text><text x="85" y="103" fill="#59dce3" font-size="9">CLASSICAL ML</text></g>
+    <g transform="translate(424 60)"><rect width="170" height="113" rx="10" fill="url(#tile)" stroke="#3b4d62"/><circle cx="85" cy="24" r="5" fill="#72d9d5"/><text x="85" y="62" fill="#f2f6ff" font-size="13" font-weight="700">REDUCE</text><text x="85" y="86" fill="#8796ad" font-size="9">SELECT · LDA · PCA</text><text x="85" y="103" fill="#59dce3" font-size="9">6 FEATURES</text></g>
+    <g transform="translate(622 60)"><rect width="170" height="113" rx="10" fill="url(#tile)" stroke="#3b4d62"/><circle cx="85" cy="24" r="5" fill="#8fc8ff"/><text x="85" y="62" fill="#f2f6ff" font-size="13" font-weight="700">QUANTUM KERNEL</text><text x="85" y="86" fill="#8796ad" font-size="9">PENNYLANE · ZZ MAP</text><text x="85" y="103" fill="#8fc8ff" font-size="9">6 QUBITS</text></g>
+    <g transform="translate(820 60)"><rect width="170" height="113" rx="10" fill="url(#tile)" stroke="#3b4d62"/><circle cx="85" cy="24" r="5" fill="#b39bff"/><text x="85" y="62" fill="#f2f6ff" font-size="13" font-weight="700">ONE-vs-REST</text><text x="85" y="86" fill="#8796ad" font-size="9">4 BINARY SVMs</text><text x="85" y="103" fill="#c28cff" font-size="9">CLASSIFICATION</text></g>
+    <g transform="translate(1018 60)"><rect width="154" height="113" rx="10" fill="url(#tile)" stroke="#3b4d62"/><circle cx="77" cy="24" r="5" fill="#c28cff"/><text x="77" y="62" fill="#f2f6ff" font-size="13" font-weight="700">DASHBOARD</text><text x="77" y="86" fill="#8796ad" font-size="9">CONFIDENCE · INSIGHTS</text><text x="77" y="103" fill="#c28cff" font-size="9">PDF · DICOM</text></g>
+  </g>
+  <text x="1170" y="211" fill="#7f8da4" font-family="monospace" font-size="9" text-anchor="end">RESEARCH PREVIEW · NOT FOR CLINICAL DECISIONS</text>
+</svg>

@@ -60,7 +60,7 @@ def render_ascii_svg(
     lines: List[str],
     output_path: Path,
     config: dict,
-    width: int = 440,
+    width: int = 560,
 ) -> Path:
     """Write a self-contained SVG that types/prints ASCII rows top-to-bottom."""
     theme = config["theme"]
@@ -70,9 +70,9 @@ def render_ascii_svg(
     line_height = round(font_size * 1.20, 2)
     ascii_fg = theme.get("ascii_fg", theme["accent"])
 
-    pad_x = 18
+    pad_x = 40
     top_y = 56
-    bottom_pad = 24
+    bottom_pad = 42
     height = int(top_y + len(lines) * line_height + bottom_pad)
     username = config.get("github_username", "user")
 
@@ -97,9 +97,21 @@ def render_ascii_svg(
 
     cursor_y = round(top_y + 18 + len(lines) * line_height + 4, 2)
     cursor_delay = len(lines) * row_delay_ms
-    svg = f"""<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-label="Animated ASCII portrait">
+    svg = f"""<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-labelledby="title desc">
+  <title id="title">Adhyayan Dimri — ASCII portrait</title>
+  <desc id="desc">A portrait rendered as animated terminal characters, framed as a custom visual identity panel.</desc>
+  <defs>
+    <linearGradient id="portraitInk" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="{theme["accent"]}"/>
+      <stop offset="1" stop-color="{ascii_fg}"/>
+    </linearGradient>
+    <radialGradient id="portraitGlow">
+      <stop offset="0" stop-color="{theme["accent"]}" stop-opacity=".12"/>
+      <stop offset="1" stop-color="{theme["accent"]}" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
   <style>
-    .cmd, .row, .cursor {{
+    .cmd, .row, .cursor, .caption {{
       font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
     }}
     .cmd {{
@@ -109,9 +121,14 @@ def render_ascii_svg(
     .prompt {{
       fill: {theme["accent"]};
     }}
+    .caption {{
+      font-size: 9px;
+      fill: {theme["muted"]};
+      letter-spacing: 1px;
+    }}
     .row {{
       font-size: {font_size}px;
-      fill: {ascii_fg};
+      fill: url(#portraitInk);
       opacity: 0;
       animation: typeRow 120ms ease-out forwards;
     }}
@@ -131,9 +148,11 @@ def render_ascii_svg(
       50%, 100% {{ opacity: 0; }}
     }}
   </style>
-{frame}  <text class="cmd" x="{pad_x}" y="52"><tspan class="prompt">❯</tspan> cat ./portrait.txt</text>
+{frame}  <ellipse cx="{width / 2}" cy="{height / 2}" rx="{width * .42}" ry="{height * .39}" fill="url(#portraitGlow)"/>
+  <text class="cmd" x="{pad_x}" y="52"><tspan class="prompt">❯</tspan> portrait.render --mode=ascii --columns={len(lines[0]) if lines else 0}</text>
 {chr(10).join(text_rows)}
   <text class="cursor" x="{pad_x}" y="{cursor_y}">█</text>
+  <text class="caption" x="{width - pad_x}" y="{height - 12}" text-anchor="end">PIXELS → CHARACTERS / PROFILE ID 01</text>
 </svg>
 """
     output_path.parent.mkdir(parents=True, exist_ok=True)

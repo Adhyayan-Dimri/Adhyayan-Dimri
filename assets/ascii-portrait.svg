@@ -1,6 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="440" height="376" viewBox="0 0 440 376" role="img" aria-label="Animated ASCII portrait">
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="444" viewBox="0 0 560 444" role="img" aria-labelledby="title desc">
+  <title id="title">Adhyayan Dimri — ASCII portrait</title>
+  <desc id="desc">A portrait rendered as animated terminal characters, framed as a custom visual identity panel.</desc>
+  <defs>
+    <linearGradient id="portraitInk" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#39d353"/>
+      <stop offset="1" stop-color="#c9f7d6"/>
+    </linearGradient>
+    <radialGradient id="portraitGlow">
+      <stop offset="0" stop-color="#39d353" stop-opacity=".12"/>
+      <stop offset="1" stop-color="#39d353" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
   <style>
-    .cmd, .row, .cursor {
+    .cmd, .row, .cursor, .caption {
       font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
     }
     .cmd {
@@ -10,9 +22,14 @@
     .prompt {
       fill: #39d353;
     }
+    .caption {
+      font-size: 9px;
+      fill: #8b949e;
+      letter-spacing: 1px;
+    }
     .row {
-      font-size: 6.5px;
-      fill: #c9f7d6;
+      font-size: 7.6px;
+      fill: url(#portraitInk);
       opacity: 0;
       animation: typeRow 120ms ease-out forwards;
     }
@@ -21,7 +38,7 @@
       fill: #39d353;
       opacity: 0;
       animation: blink 1s step-end infinite;
-      animation-delay: 608ms;
+      animation-delay: 456ms;
     }
     @keyframes typeRow {
       from { opacity: 0; transform: translateX(-4px); }
@@ -32,50 +49,52 @@
       50%, 100% { opacity: 0; }
     }
   </style>
-  <rect x="0.5" y="0.5" width="439" height="375" rx="12" fill="#0d1117" stroke="#30363d"/>
-  <path d="M1 12 A11 11 0 0 1 12 1 H428 A11 11 0 0 1 439 12 V34 H1 Z" fill="#161b22"/>
-  <line x1="1" y1="34" x2="439" y2="34" stroke="#30363d"/>
+  <rect x="0.5" y="0.5" width="559" height="443" rx="12" fill="#0d1117" stroke="#30363d"/>
+  <path d="M1 12 A11 11 0 0 1 12 1 H548 A11 11 0 0 1 559 12 V34 H1 Z" fill="#161b22"/>
+  <line x1="1" y1="34" x2="559" y2="34" stroke="#30363d"/>
   <circle cx="20" cy="17.5" r="5" fill="#ff5f56"/>
   <circle cx="36" cy="17.5" r="5" fill="#ffbd2e"/>
   <circle cx="52" cy="17.5" r="5" fill="#27c93f"/>
-  <text class="cmd" x="18" y="52"><tspan class="prompt">❯</tspan> cat ./portrait.txt</text>
-  <text class="row" x="18" y="74.0" xml:space="preserve" style="animation-delay:0ms">                           ..,:;;:,</text>
-  <text class="row" x="18" y="81.8" xml:space="preserve" style="animation-delay:16ms">                        ,-+##%##%%%**++*+=-=;;,</text>
-  <text class="row" x="18" y="89.6" xml:space="preserve" style="animation-delay:32ms">                    ,;+###+*+***###%%%*+*+=###==--=;,</text>
-  <text class="row" x="18" y="97.4" xml:space="preserve" style="animation-delay:48ms">                 ;===+++=;;;;-;-;-=====+*#%*=--==-*##+=:</text>
-  <text class="row" x="18" y="105.2" xml:space="preserve" style="animation-delay:64ms">              ,-**=-==-;;;;;;;;---==++=-=*+=+=++=-;=+*#%+:</text>
-  <text class="row" x="18" y="113.0" xml:space="preserve" style="animation-delay:80ms">           .-+**+-=--;-=---------;;;;::;-=++#*##*#+===+#@%-</text>
-  <text class="row" x="18" y="120.8" xml:space="preserve" style="animation-delay:96ms">          .*%*-==-=---;;;-:::,::::::;;-====+==+*+****=--**%#:</text>
-  <text class="row" x="18" y="128.6" xml:space="preserve" style="animation-delay:112ms">         ,**=;-===-=-::;;:::::::::;;;:::;:;::::;=-;;=+*=-=+%%;</text>
-  <text class="row" x="18" y="136.4" xml:space="preserve" style="animation-delay:128ms">        ,*#---=+==:;:,:;;-;::::;::;;;;;;;;;-===;;--;;;;;-=-=+#-</text>
-  <text class="row" x="18" y="144.2" xml:space="preserve" style="animation-delay:144ms">       :++--+-+-;;::::;--;:,:;:::::;;;;;;;:::::::,,:::;;-;;:--%=</text>
-  <text class="row" x="18" y="152.0" xml:space="preserve" style="animation-delay:160ms">       -+=:=;;+--;;;;=--;:;:::,,,:::::,,::::::;;;;;;;;;;--==*+#+</text>
-  <text class="row" x="18" y="159.8" xml:space="preserve" style="animation-delay:176ms">      :*+:---+==--;-=-;;::::,,,::::,,,::::;::::::;;-===---;-#=+;</text>
-  <text class="row" x="18" y="167.6" xml:space="preserve" style="animation-delay:192ms">      ;#-;-=+-:----=-;:,,,::,,::::,,::::,:,,,:;;--=++***##-:++;.</text>
-  <text class="row" x="18" y="175.4" xml:space="preserve" style="animation-delay:208ms">      +*=;;=;-;-===-::::;::::::::,,:,,,,,,,,;-==++*##%%@@@%--=;</text>
-  <text class="row" x="18" y="183.2" xml:space="preserve" style="animation-delay:224ms">      +#=;;=--=;;=-;:;;::,:::::,,,:,,,,,,::;=+*##%@@@@@@@@@%::</text>
-  <text class="row" x="18" y="191.0" xml:space="preserve" style="animation-delay:240ms">      :#+;:=-;=-;=;;;::::;:,,,,,::,,,,,,::-+**#%@@@@@##**##@;</text>
-  <text class="row" x="18" y="198.8" xml:space="preserve" style="animation-delay:256ms">       ;+=:;-:;-;;:-;:,::::::,,::,,.,,,;-=**##%@@%*=:,:;=**@=</text>
-  <text class="row" x="18" y="206.6" xml:space="preserve" style="animation-delay:272ms">        -+;;;:::::,,;,,,,;;;:,:::,,,,,:;-==+*#%@%*-;;;-==++##</text>
-  <text class="row" x="18" y="214.4" xml:space="preserve" style="animation-delay:288ms">         ;-;,:::,,....;-=+++++-;,,,,,::::;;-++*%@*-;,,.;*-;-%=</text>
-  <text class="row" x="18" y="222.2" xml:space="preserve" style="animation-delay:304ms">          :-:::,,,..:=*####%#*==---=-;;;;---=+*%@#-:::;-*+##%%:</text>
-  <text class="row" x="18" y="230.0" xml:space="preserve" style="animation-delay:320ms">           ;;,,,,,,.=###%%@%***#*+=;,;;,::;;-=*%@%#*+===+**#%@%.</text>
-  <text class="row" x="18" y="237.8" xml:space="preserve" style="animation-delay:336ms">           ==,,,,,,:-*%%@@@%##+-:;,.,*#-;-=-=++*#%%%%%%##*#@@@@*</text>
-  <text class="row" x="18" y="245.6" xml:space="preserve" style="animation-delay:352ms">           ===-;;;::;+%@@@%#+=-;-+==+===+*****+*###%%%%###%%%%%@;</text>
-  <text class="row" x="18" y="253.4" xml:space="preserve" style="animation-delay:368ms">           =-*%*=--;;=#%%%%%##*******#######****#%##%%@#++*####%#</text>
-  <text class="row" x="18" y="261.2" xml:space="preserve" style="animation-delay:384ms">           ,-**=;;==--#%%%%%%%%%%%%%%%%%%%#**+**%@@%%%%@@*-=+**##</text>
-  <text class="row" x="18" y="269.0" xml:space="preserve" style="animation-delay:400ms">            ,+#::+-+%+*##%%%%%%%%%%%%%%###+==%@@%**++==++%#++++*#</text>
-  <text class="row" x="18" y="276.8" xml:space="preserve" style="animation-delay:416ms">             .*#-*=-+****#######*###%##**+==;**=;:,:;;-*#%#*+++##</text>
-  <text class="row" x="18" y="284.6" xml:space="preserve" style="animation-delay:432ms">              .+#%%===+++*************++==++=+=-;;;;;-+#%%@%=--%#</text>
-  <text class="row" x="18" y="292.4" xml:space="preserve" style="animation-delay:448ms">                ;*#%*+==*+**+***++=+++====+++****++**##**+**=--*%=+-:,:,</text>
-  <text class="row" x="18" y="300.2" xml:space="preserve" style="animation-delay:464ms">                  ,;;;,,=**#+++===---====++*####*+==-=--=+*%@@=+%=@@@%+#*-:</text>
-  <text class="row" x="18" y="308.0" xml:space="preserve" style="animation-delay:480ms">                         -*#*++=-==-====---;-=-;::;-=+****#@%%#%*+%@*+=*%%#%#**=-:.</text>
-  <text class="row" x="18" y="315.8" xml:space="preserve" style="animation-delay:496ms">                        .:++*+++===+#%*+=--==+++==-==-;:;-+*##@-=#%-*%*+++++=+*#%##*=;,</text>
-  <text class="row" x="18" y="323.6" xml:space="preserve" style="animation-delay:512ms">                      ,+%@%*=++=++=++++++++*###*+=-;:;-++**#%@+ :%==%%%*++-;+#######%@@#+-,</text>
-  <text class="row" x="18" y="331.4" xml:space="preserve" style="animation-delay:528ms">                    ,=%@#%@@*-====+++=====++*++=+===+*###%@@@%:.;+-%%@%*+-=##**%#%%#*==+****=,</text>
-  <text class="row" x="18" y="339.2" xml:space="preserve" style="animation-delay:544ms">            :=*+**++#%=;*###**-----=======++*****##%%######%%=,.--=#@@@#+*%=;=**##+-=*#%%%#%%%*:</text>
-  <text class="row" x="18" y="347.0" xml:space="preserve" style="animation-delay:560ms">         ,-#@@@#*#@%%#::;;#*+%*;;;-;;;;;--==++*####*****+==*=-:.-;-;*@####=;-**##-;=##%@%%%%%%%@=</text>
-  <text class="row" x="18" y="354.8" xml:space="preserve" style="animation-delay:576ms">      :+#%@@%#*+;+@##*,%#=@#+#@+-----;;;;;;----=====---;;-==--:,-;=:-*#%*---=##*-;=+*####**++++*%*:</text>
-  <text class="row" x="18" y="362.6" xml:space="preserve" style="animation-delay:592ms">    :*@@%%##*+=--+%##* *@#%#*#%#;=------;;;;:::,::::;;::;==;=-=:;-+:;=##----=++-;-=*##*+===++**###@;</text>
-  <text class="cursor" x="18" y="374.4">█</text>
+  <ellipse cx="280.0" cy="222.0" rx="235.2" ry="173.16" fill="url(#portraitGlow)"/>
+  <text class="cmd" x="40" y="52"><tspan class="prompt">❯</tspan> portrait.render --mode=ascii --columns=35</text>
+  <text class="row" x="40" y="74.0" xml:space="preserve" style="animation-delay:0ms">                           ..,:;;:,</text>
+  <text class="row" x="40" y="83.12" xml:space="preserve" style="animation-delay:12ms">                        ,-+##%##%%%**++*+=-=;;,</text>
+  <text class="row" x="40" y="92.24" xml:space="preserve" style="animation-delay:24ms">                    ,;+###+*+***###%%%*+*+=###==--=;,</text>
+  <text class="row" x="40" y="101.36" xml:space="preserve" style="animation-delay:36ms">                 ;===+++=;;;;-;-;-=====+*#%*=--==-*##+=:</text>
+  <text class="row" x="40" y="110.48" xml:space="preserve" style="animation-delay:48ms">              ,-**=-==-;;;;;;;;---==++=-=*+=+=++=-;=+*#%+:</text>
+  <text class="row" x="40" y="119.6" xml:space="preserve" style="animation-delay:60ms">           .-+**+-=--;-=---------;;;;::;-=++#*##*#+===+#@%-</text>
+  <text class="row" x="40" y="128.72" xml:space="preserve" style="animation-delay:72ms">          .*%*-==-=---;;;-:::,::::::;;-====+==+*+****=--**%#:</text>
+  <text class="row" x="40" y="137.84" xml:space="preserve" style="animation-delay:84ms">         ,**=;-===-=-::;;:::::::::;;;:::;:;::::;=-;;=+*=-=+%%;</text>
+  <text class="row" x="40" y="146.96" xml:space="preserve" style="animation-delay:96ms">        ,*#---=+==:;:,:;;-;::::;::;;;;;;;;;-===;;--;;;;;-=-=+#-</text>
+  <text class="row" x="40" y="156.08" xml:space="preserve" style="animation-delay:108ms">       :++--+-+-;;::::;--;:,:;:::::;;;;;;;:::::::,,:::;;-;;:--%=</text>
+  <text class="row" x="40" y="165.2" xml:space="preserve" style="animation-delay:120ms">       -+=:=;;+--;;;;=--;:;:::,,,:::::,,::::::;;;;;;;;;;--==*+#+</text>
+  <text class="row" x="40" y="174.32" xml:space="preserve" style="animation-delay:132ms">      :*+:---+==--;-=-;;::::,,,::::,,,::::;::::::;;-===---;-#=+;</text>
+  <text class="row" x="40" y="183.44" xml:space="preserve" style="animation-delay:144ms">      ;#-;-=+-:----=-;:,,,::,,::::,,::::,:,,,:;;--=++***##-:++;.</text>
+  <text class="row" x="40" y="192.56" xml:space="preserve" style="animation-delay:156ms">      +*=;;=;-;-===-::::;::::::::,,:,,,,,,,,;-==++*##%%@@@%--=;</text>
+  <text class="row" x="40" y="201.68" xml:space="preserve" style="animation-delay:168ms">      +#=;;=--=;;=-;:;;::,:::::,,,:,,,,,,::;=+*##%@@@@@@@@@%::</text>
+  <text class="row" x="40" y="210.8" xml:space="preserve" style="animation-delay:180ms">      :#+;:=-;=-;=;;;::::;:,,,,,::,,,,,,::-+**#%@@@@@##**##@;</text>
+  <text class="row" x="40" y="219.92" xml:space="preserve" style="animation-delay:192ms">       ;+=:;-:;-;;:-;:,::::::,,::,,.,,,;-=**##%@@%*=:,:;=**@=</text>
+  <text class="row" x="40" y="229.04" xml:space="preserve" style="animation-delay:204ms">        -+;;;:::::,,;,,,,;;;:,:::,,,,,:;-==+*#%@%*-;;;-==++##</text>
+  <text class="row" x="40" y="238.16" xml:space="preserve" style="animation-delay:216ms">         ;-;,:::,,....;-=+++++-;,,,,,::::;;-++*%@*-;,,.;*-;-%=</text>
+  <text class="row" x="40" y="247.28" xml:space="preserve" style="animation-delay:228ms">          :-:::,,,..:=*####%#*==---=-;;;;---=+*%@#-:::;-*+##%%:</text>
+  <text class="row" x="40" y="256.4" xml:space="preserve" style="animation-delay:240ms">           ;;,,,,,,.=###%%@%***#*+=;,;;,::;;-=*%@%#*+===+**#%@%.</text>
+  <text class="row" x="40" y="265.52" xml:space="preserve" style="animation-delay:252ms">           ==,,,,,,:-*%%@@@%##+-:;,.,*#-;-=-=++*#%%%%%%##*#@@@@*</text>
+  <text class="row" x="40" y="274.64" xml:space="preserve" style="animation-delay:264ms">           ===-;;;::;+%@@@%#+=-;-+==+===+*****+*###%%%%###%%%%%@;</text>
+  <text class="row" x="40" y="283.76" xml:space="preserve" style="animation-delay:276ms">           =-*%*=--;;=#%%%%%##*******#######****#%##%%@#++*####%#</text>
+  <text class="row" x="40" y="292.88" xml:space="preserve" style="animation-delay:288ms">           ,-**=;;==--#%%%%%%%%%%%%%%%%%%%#**+**%@@%%%%@@*-=+**##</text>
+  <text class="row" x="40" y="302.0" xml:space="preserve" style="animation-delay:300ms">            ,+#::+-+%+*##%%%%%%%%%%%%%%###+==%@@%**++==++%#++++*#</text>
+  <text class="row" x="40" y="311.12" xml:space="preserve" style="animation-delay:312ms">             .*#-*=-+****#######*###%##**+==;**=;:,:;;-*#%#*+++##</text>
+  <text class="row" x="40" y="320.24" xml:space="preserve" style="animation-delay:324ms">              .+#%%===+++*************++==++=+=-;;;;;-+#%%@%=--%#</text>
+  <text class="row" x="40" y="329.36" xml:space="preserve" style="animation-delay:336ms">                ;*#%*+==*+**+***++=+++====+++****++**##**+**=--*%=+-:,:,</text>
+  <text class="row" x="40" y="338.48" xml:space="preserve" style="animation-delay:348ms">                  ,;;;,,=**#+++===---====++*####*+==-=--=+*%@@=+%=@@@%+#*-:</text>
+  <text class="row" x="40" y="347.6" xml:space="preserve" style="animation-delay:360ms">                         -*#*++=-==-====---;-=-;::;-=+****#@%%#%*+%@*+=*%%#%#**=-:.</text>
+  <text class="row" x="40" y="356.72" xml:space="preserve" style="animation-delay:372ms">                        .:++*+++===+#%*+=--==+++==-==-;:;-+*##@-=#%-*%*+++++=+*#%##*=;,</text>
+  <text class="row" x="40" y="365.84" xml:space="preserve" style="animation-delay:384ms">                      ,+%@%*=++=++=++++++++*###*+=-;:;-++**#%@+ :%==%%%*++-;+#######%@@#+-,</text>
+  <text class="row" x="40" y="374.96" xml:space="preserve" style="animation-delay:396ms">                    ,=%@#%@@*-====+++=====++*++=+===+*###%@@@%:.;+-%%@%*+-=##**%#%%#*==+****=,</text>
+  <text class="row" x="40" y="384.08" xml:space="preserve" style="animation-delay:408ms">            :=*+**++#%=;*###**-----=======++*****##%%######%%=,.--=#@@@#+*%=;=**##+-=*#%%%#%%%*:</text>
+  <text class="row" x="40" y="393.2" xml:space="preserve" style="animation-delay:420ms">         ,-#@@@#*#@%%#::;;#*+%*;;;-;;;;;--==++*####*****+==*=-:.-;-;*@####=;-**##-;=##%@%%%%%%%@=</text>
+  <text class="row" x="40" y="402.32" xml:space="preserve" style="animation-delay:432ms">      :+#%@@%#*+;+@##*,%#=@#+#@+-----;;;;;;----=====---;;-==--:,-;=:-*#%*---=##*-;=+*####**++++*%*:</text>
+  <text class="row" x="40" y="411.44" xml:space="preserve" style="animation-delay:444ms">    :*@@%%##*+=--+%##* *@#%#*#%#;=------;;;;:::,::::;;::;==;=-=:;-+:;=##----=++-;-=*##*+===++**###@;</text>
+  <text class="cursor" x="40" y="424.56">█</text>
+  <text class="caption" x="520" y="432" text-anchor="end">PIXELS → CHARACTERS / PROFILE ID 01</text>
 </svg>
