@@ -13,11 +13,15 @@
 
 <br />
 
-> **I like taking ambitious AI ideas all the way to a working system.** I’m Adhyayan, a Computer Science student at MIT Bengaluru ('29), AI Development Intern at Internloom, and Google Student Ambassador 2026. I build across computer vision, quantum ML, and autonomous agents—with a focus on the parts that make a model useful: evaluation, latency, data flow, and the interface around it.
+## 👋 About me
+
+I’m **Adhyayan Dimri**, a Computer Science student at **MIT Bengaluru (Class of 2029)**. I’m interested in the space between research and working software: building the model, testing it honestly, and wrapping it in a system people can use.
+
+My projects range from local-first video intelligence and quantum-kernel MRI classification to voice-enabled agents, developer security tools, and data utilities. I like learning across the stack and getting the details right—from how frames enter a pipeline to how a result is explained in the UI.
 
 <div align="center">
 
-<img src="./assets/signals.svg" alt="98 percent fewer VLM activations, 28.4 FPS Ocula throughput, and a six-qubit QSVM kernel" width="100%" />
+<img src="./assets/signals.svg" alt="Two-time national hackathon finalist, Google Student Ambassador 2026, AI Development Intern at Internloom" width="100%" />
 
 <sub><a href="https://github.com/Adhyayan-Dimri/Ocula/blob/main/BENCHMARK_REPORT.md">Open Ocula’s 500-frame benchmark report →</a></sub>
 
@@ -40,7 +44,17 @@
 
 <br />
 
-## The work
+## 💼 Experience & recognition
+
+| When | Experience |
+|---|---|
+| **Now** | **AI Development Intern** at Internloom |
+| **2026** | **Google Student Ambassador** — campus community and developer programs |
+| **Earlier** | **Intern** at GEMS (GMR Engineering & Management Services) |
+| **2029** | **B.Tech Computer Science** at MIT Bengaluru |
+| **Achievement** | **2× National Hackathon Finalist** |
+
+## 🚀 Featured systems
 
 <table>
 <tr>
@@ -48,7 +62,9 @@
 
 ### 👁️ 01 / SEE — [Ocula](https://github.com/Adhyayan-Dimri/Ocula)
 
-**Video intelligence designed to run locally.** Ocula turns live or recorded footage into searchable events: a staged vision pipeline handles detection and tracking, event rules decide what matters, and a vision-language model checks only candidate incidents. In a 500-frame benchmark, the cascade avoided 98% of VLM activations while sustaining 28.4 FPS.
+**Video intelligence designed to run locally.** Ocula ingests camera streams and recordings, tracks objects, applies explainable event rules, and asks a quantized vision-language model to verify only candidate incidents. A grounded RAG assistant can answer timestamp and semantic questions over the footage; event tracks also power Parquet heatmaps without rerunning inference.
+
+On a 500-frame Apple Silicon run, the early-exit cascade avoided **98% of VLM activations** and sustained **28.4 FPS**. [Read the benchmark →](https://github.com/Adhyayan-Dimri/Ocula/blob/main/BENCHMARK_REPORT.md)
 
 `YOLO11` `ByteTrack` `FastAPI` `LanceDB` `Parquet`
 
@@ -59,7 +75,9 @@
 
 ### 🧠 02 / CLASSIFY — [QSVM NeuroDx](https://github.com/Adhyayan-Dimri/QSVM_NeuroDx)
 
-**A classical-to-quantum MRI classification experiment.** Fine-tuned VGG16 features are reduced and passed to a six-qubit PennyLane quantum kernel, with four-way predictions delivered through a React dashboard.
+**A classical-to-quantum MRI classification experiment.** Fine-tuned VGG16 extracts image features, a leakage-aware preprocessing pipeline reduces them, and a six-qubit PennyLane kernel feeds four one-vs-rest SVM classifiers. The React dashboard provides confidence-scored results, model insights, scan history, and PDF/DICOM report exports.
+
+This is a research preview, not a clinical diagnostic tool. The repo includes a mock inference fallback so the interface can still be explored without trained model artifacts.
 
 `VGG16` `PennyLane` `FastAPI` `React` `DICOM`
 
@@ -72,7 +90,7 @@
 
 ### ✨ 03 / ACT — [ChronoOS](https://github.com/Adhyayan-Dimri/ChronoOS)
 
-**An executive assistant built around tools and context.** Voice telemetry, Amazon Bedrock, and MCP connect an agent workflow to a desktop-style command center.
+**An executive chief-of-staff agent.** ChronoOS combines multi-turn Alexa+ voice telemetry with Amazon Bedrock and MCP tools, presented through a Raycast-inspired orchestration interface. The focus is on connecting voice, context, and tools into a coherent assistant workflow.
 
 `Amazon Bedrock` `MCP` `Python`
 
@@ -83,7 +101,7 @@
 
 ### 🛡️ 04 / SECURE — [Dependly](https://github.com/Adhyayan-Dimri/Dependly)
 
-**Make dependency risk easier to reason about.** Explore transitive exposure and downstream blast radius, then identify practical remediation paths.
+**Make dependency risk easier to reason about.** Dependly maps transitive exposure and downstream blast radius so teams can see how a vulnerable package propagates through a project, then surface one-click remediation options.
 
 `TypeScript` `Supply-chain security`
 
@@ -95,16 +113,16 @@
 
 <br />
 
-## Other things I’ve built
+## 🧪 More things I’ve built
 
-| Project | The idea |
+| Project | What I built |
 |---|---|
-| [Agentic Honeypot](https://github.com/Adhyayan-Dimri/agenticHoneypot) | Analyze scam messages, engage suspicious senders, and extract useful indicators. |
-| [Power Load Forecasting](https://github.com/Adhyayan-Dimri/PowerConsumption_Prediction) | Forecast 15-minute electricity demand with context-specific XGBoost models tuned using Optuna. |
-| [FormFlow](https://github.com/Adhyayan-Dimri/FormFlow) | Create shareable forms and turn responses into useful summaries. |
-| [SheetFusion](https://github.com/Adhyayan-Dimri/SheetFusion) | Merge spreadsheets with privacy in mind. |
-| [OccasionDesk](https://github.com/Adhyayan-Dimri/OccasionDesk) | Generate personalized greeting cards from event rosters. |
-| [DSA](https://github.com/Adhyayan-Dimri/DSA) | Data structures and algorithm practice. |
+| [Agentic Honeypot](https://github.com/Adhyayan-Dimri/agenticHoneypot) | An autonomous scam-analysis agent that detects suspicious messages, engages through a believable persona, and extracts indicators such as payment handles and phishing links. |
+| [Power Load Forecasting](https://github.com/Adhyayan-Dimri/PowerConsumption_Prediction) | Context-aware 15-minute electricity forecasts using separate XGBoost models by season, time of day, and weekday/weekend, with Optuna tuning and formatted Excel output. |
+| [FormFlow](https://github.com/Adhyayan-Dimri/FormFlow) | A full-stack AI form builder with shareable forms, email-gated responses, and intelligent summaries. |
+| [SheetFusion](https://github.com/Adhyayan-Dimri/SheetFusion) | A privacy-focused spreadsheet merger that joins Excel/CSV files in memory without a database or disk writes. |
+| [OccasionDesk](https://github.com/Adhyayan-Dimri/OccasionDesk) | Automates birthday and anniversary cards from Excel rosters, with personalized AI backgrounds or reusable templates. |
+| [DSA](https://github.com/Adhyayan-Dimri/DSA) | A growing collection of data structures and LeetCode practice in Java. |
 
 ## The toolkit
 
@@ -115,24 +133,25 @@
 **ML & data:** YOLO · XGBoost · Optuna · PennyLane · RAG · LanceDB · Parquet  
 **Build & ship:** FastAPI · React · Node.js · Docker · Kubernetes · MCP
 
-<details>
-<summary><b>What I’m drawn to</b></summary>
-<br />
+## 🧭 What I’m exploring
 
-- Turning research ideas into end-to-end systems people can actually use
-- Making local AI practical through careful evaluation, efficient pipelines, and clear interfaces
-- Exploring the boundaries between classical ML, quantum kernels, and tool-using agents
-- Always up for conversations about applied AI, edge vision, and useful developer tools
+- **Applied ML:** evaluating models beyond a single accuracy number and making inference practical on modest hardware.
+- **Computer vision:** multi-stage perception, tracking, event detection, and grounded search over video.
+- **Agent systems:** connecting tool use, context, and voice into assistants that complete useful workflows.
+- **Quantum ML:** experimenting with quantum kernels as part of classical machine-learning pipelines.
+- **Product engineering:** APIs, data handling, dashboards, and reports that make an ML system understandable.
 
-</details>
+### Ask me about
+
+Computer vision pipelines · PennyLane and quantum kernels · MCP agents · FastAPI/React integration · ML evaluation
+
+## 📫 Connect
+
+I’m open to collaborating on applied AI, edge inference, and agentic systems. Reach me through [LinkedIn](https://www.linkedin.com/in/adhyayan-dimri/) or [explore all my repositories](https://github.com/Adhyayan-Dimri?tab=repositories).
 
 <div align="center">
 
-### 2× National Hackathon Finalist · AI Dev Intern · Google Student Ambassador ’26
-
-*Open to conversations about applied AI, edge inference, and agentic systems.*
-
-[Browse all builds](https://github.com/Adhyayan-Dimri?tab=repositories) · [Connect on LinkedIn](https://www.linkedin.com/in/adhyayan-dimri/)
+### Build the whole system. Make every part count.
 
 <br />
 

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="198" viewBox="0 0 1200 198" role="img" aria-labelledby="title desc">
-  <title id="title">Selected engineering signals</title>
-  <desc id="desc">Ocula avoids 98 percent of vision-language model activations and sustains 28.4 frames per second in a 500-frame Apple Silicon benchmark; QSVM NeuroDx uses a six-qubit quantum feature map.</desc>
+  <title id="title">Career highlights</title>
+  <desc id="desc">Two-time national hackathon finalist, Google Student Ambassador 2026, and AI development intern at Internloom.</desc>
   <defs>
     <linearGradient id="line" x1="0" x2="1">
       <stop stop-color="#39d353"/><stop offset=".52" stop-color="#59dce3"/><stop offset="1" stop-color="#c28cff"/>
@@ -11,30 +11,30 @@
   </defs>
   <rect x="1" y="1" width="1198" height="196" rx="18" fill="#0b1019" stroke="#2e3b50"/>
   <path d="M19 2h1162a17 17 0 0 1 17 17v3H2v-3A17 17 0 0 1 19 2z" fill="url(#line)" opacity=".9"/>
-  <text x="28" y="48" fill="#7e8ca4" font-family="monospace" font-size="12" letter-spacing="2.4">SELECTED ENGINEERING SIGNALS</text>
+  <text x="28" y="48" fill="#7e8ca4" font-family="monospace" font-size="12" letter-spacing="2.4">MILESTONES &amp; ROLES</text>
   <g transform="translate(28 65)">
     <rect width="356" height="108" rx="10" fill="url(#tile)" stroke="#354459"/>
     <circle cx="28" cy="29" r="5" fill="#39d353"/>
-    <text x="20" y="82" fill="#39d353" font-family="Arial, Helvetica, sans-serif" font-size="48" font-weight="700" letter-spacing="-2">98%</text>
-    <text x="166" y="44" fill="#eef4ff" font-family="monospace" font-size="14" font-weight="700">VLM CALLS</text>
-    <text x="166" y="65" fill="#eef4ff" font-family="monospace" font-size="14" font-weight="700">AVOIDED</text>
-    <text x="166" y="87" fill="#7e8ca4" font-family="monospace" font-size="10">EARLY-EXIT CASCADE</text>
+    <text x="20" y="82" fill="#39d353" font-family="Arial, Helvetica, sans-serif" font-size="49" font-weight="700" letter-spacing="-2">2×</text>
+    <text x="112" y="45" fill="#eef4ff" font-family="monospace" font-size="14" font-weight="700">NATIONAL</text>
+    <text x="112" y="66" fill="#eef4ff" font-family="monospace" font-size="14" font-weight="700">HACKATHON</text>
+    <text x="112" y="87" fill="#a7b5cb" font-family="monospace" font-size="12">FINALIST</text>
   </g>
   <g transform="translate(422 65)">
     <rect width="356" height="108" rx="10" fill="url(#tile)" stroke="#354459"/>
     <circle cx="28" cy="29" r="5" fill="#59dce3"/>
-    <text x="20" y="82" fill="#59dce3" font-family="Arial, Helvetica, sans-serif" font-size="45" font-weight="700" letter-spacing="-2">28.4</text>
-    <text x="185" y="47" fill="#eef4ff" font-family="monospace" font-size="16" font-weight="700">FRAMES</text>
-    <text x="185" y="68" fill="#eef4ff" font-family="monospace" font-size="16" font-weight="700">/ SECOND</text>
-    <text x="185" y="89" fill="#7e8ca4" font-family="monospace" font-size="10">SUSTAINED THROUGHPUT</text>
+    <text x="20" y="78" fill="#59dce3" font-family="Arial, Helvetica, sans-serif" font-size="38" font-weight="700" letter-spacing="-2">'26</text>
+    <text x="111" y="45" fill="#eef4ff" font-family="monospace" font-size="14" font-weight="700">GOOGLE STUDENT</text>
+    <text x="111" y="66" fill="#eef4ff" font-family="monospace" font-size="14" font-weight="700">AMBASSADOR</text>
+    <text x="111" y="87" fill="#a7b5cb" font-family="monospace" font-size="12">CAMPUS COMMUNITY</text>
   </g>
   <g transform="translate(816 65)">
     <rect width="356" height="108" rx="10" fill="url(#tile)" stroke="#354459"/>
     <circle cx="28" cy="29" r="5" fill="#c28cff"/>
-    <text x="20" y="82" fill="#c28cff" font-family="Arial, Helvetica, sans-serif" font-size="45" font-weight="700" letter-spacing="-2">06</text>
-    <text x="125" y="47" fill="#eef4ff" font-family="monospace" font-size="16" font-weight="700">QUBIT</text>
-    <text x="125" y="68" fill="#eef4ff" font-family="monospace" font-size="16" font-weight="700">QUANTUM KERNEL</text>
-    <text x="125" y="89" fill="#7e8ca4" font-family="monospace" font-size="10">QSVM NEURODX · PENNYLANE</text>
+    <text x="20" y="78" fill="#c28cff" font-family="Arial, Helvetica, sans-serif" font-size="39" font-weight="700" letter-spacing="-2">AI</text>
+    <text x="101" y="45" fill="#eef4ff" font-family="monospace" font-size="14" font-weight="700">DEVELOPMENT</text>
+    <text x="101" y="66" fill="#eef4ff" font-family="monospace" font-size="14" font-weight="700">INTERN</text>
+    <text x="101" y="87" fill="#a7b5cb" font-family="monospace" font-size="12">INTERNLOOM</text>
   </g>
-  <text x="1171" y="190" fill="#6d7b92" font-family="monospace" font-size="9" text-anchor="end">OCULA · 500-FRAME BENCHMARK  /  QSVM NEURODX · PENNYLANE</text>
+  <text x="1171" y="190" fill="#6d7b92" font-family="monospace" font-size="9" text-anchor="end">COMPUTER SCIENCE · MIT BENGALURU · CLASS OF 2029</text>
 </svg>
