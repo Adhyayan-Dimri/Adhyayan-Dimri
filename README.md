@@ -5,7 +5,9 @@
 <br />
 
 [![GitHub](https://img.shields.io/badge/GitHub-Projects-111827?style=flat-square&logo=github)](https://github.com/Adhyayan-Dimri?tab=repositories)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Open-7C3AED?style=flat-square&logo=vercel&logoColor=white)](https://adhyayan-dimri.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Let's%20connect-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/adhyayan-dimri/)
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0003--9275--2815-A6CE39?style=flat-square&logo=orcid&logoColor=white)](https://orcid.org/0009-0003-9275-2815)
 
 </div>
 
@@ -15,10 +17,25 @@
 
 <div align="center">
 
-<b>98%</b> of VLM calls avoided · <b>28.4 FPS</b> sustained · <b>6-qubit</b> quantum kernel
+<img src="./assets/signals.svg" alt="98 percent fewer VLM activations, 28.4 FPS Ocula throughput, and a six-qubit QSVM kernel" width="100%" />
 
-<sub>Ocula results from a 500-frame Apple Silicon benchmark · <a href="https://github.com/Adhyayan-Dimri/Ocula/blob/main/BENCHMARK_REPORT.md">see the benchmark</a></sub>
+<sub><a href="https://github.com/Adhyayan-Dimri/Ocula/blob/main/BENCHMARK_REPORT.md">Open Ocula’s 500-frame benchmark report →</a></sub>
 
+</div>
+
+<br />
+
+<div align="center">
+<table>
+<tr>
+<td width="46%" valign="middle" align="center">
+<img src="./assets/ascii-portrait.svg" alt="Animated terminal-style portrait of Adhyayan" width="100%" />
+</td>
+<td width="54%" valign="middle" align="center">
+<img src="./assets/info-card.svg" alt="Animated terminal profile card with focus, experience, and flagship builds" width="100%" />
+</td>
+</tr>
+</table>
 </div>
 
 <br />
@@ -29,7 +46,7 @@
 <tr>
 <td width="50%" valign="top">
 
-### 01 / SEE — [Ocula](https://github.com/Adhyayan-Dimri/Ocula)
+### 👁️ 01 / SEE — [Ocula](https://github.com/Adhyayan-Dimri/Ocula)
 
 **Video intelligence designed to run locally.** Ocula turns live or recorded footage into searchable events: a staged vision pipeline handles detection and tracking, event rules decide what matters, and a vision-language model checks only candidate incidents. In a 500-frame benchmark, the cascade avoided 98% of VLM activations while sustaining 28.4 FPS.
 
@@ -40,7 +57,7 @@
 </td>
 <td width="50%" valign="top">
 
-### 02 / CLASSIFY — [QSVM NeuroDx](https://github.com/Adhyayan-Dimri/QSVM_NeuroDx)
+### 🧠 02 / CLASSIFY — [QSVM NeuroDx](https://github.com/Adhyayan-Dimri/QSVM_NeuroDx)
 
 **A classical-to-quantum MRI classification experiment.** Fine-tuned VGG16 features are reduced and passed to a six-qubit PennyLane quantum kernel, with four-way predictions delivered through a React dashboard.
 
@@ -53,7 +70,7 @@
 <tr>
 <td width="50%" valign="top">
 
-### 03 / ACT — [ChronoOS](https://github.com/Adhyayan-Dimri/ChronoOS)
+### ✨ 03 / ACT — [ChronoOS](https://github.com/Adhyayan-Dimri/ChronoOS)
 
 **An executive assistant built around tools and context.** Voice telemetry, Amazon Bedrock, and MCP connect an agent workflow to a desktop-style command center.
 
@@ -64,7 +81,7 @@
 </td>
 <td width="50%" valign="top">
 
-### 04 / SECURE — [Dependly](https://github.com/Adhyayan-Dimri/Dependly)
+### 🛡️ 04 / SECURE — [Dependly](https://github.com/Adhyayan-Dimri/Dependly)
 
 **Make dependency risk easier to reason about.** Explore transitive exposure and downstream blast radius, then identify practical remediation paths.
 
@@ -89,24 +106,33 @@
 | [OccasionDesk](https://github.com/Adhyayan-Dimri/OccasionDesk) | Generate personalized greeting cards from event rosters. |
 | [DSA](https://github.com/Adhyayan-Dimri/DSA) | Data structures and algorithm practice. |
 
-## Current toolkit
+## The toolkit
 
-**Build:** Python · TypeScript · JavaScript · Java · C · Swift  
-**ML:** PyTorch · TensorFlow · YOLO · XGBoost · Optuna · PennyLane · RAG  
-**Ship:** FastAPI · React · Node.js · Docker · Kubernetes · MCP · LanceDB
+<div align="center">
+<img src="https://skillicons.dev/icons?i=python,java,c,javascript,typescript,swift,pytorch,tensorflow,fastapi,react,nodejs,docker,kubernetes,aws,git&perline=8" alt="Languages, machine learning, web, cloud, and engineering tools" />
+</div>
 
-## A little about me
+**ML & data:** YOLO · XGBoost · Optuna · PennyLane · RAG · LanceDB · Parquet  
+**Build & ship:** FastAPI · React · Node.js · Docker · Kubernetes · MCP
 
-- AI Development Intern at **Internloom**
-- **Google Student Ambassador**, 2026
-- Computer Science at **MIT Bengaluru**, Class of 2029
-- **2× National Hackathon Finalist**
+<details>
+<summary><b>What I’m drawn to</b></summary>
+<br />
+
+- Turning research ideas into end-to-end systems people can actually use
+- Making local AI practical through careful evaluation, efficient pipelines, and clear interfaces
+- Exploring the boundaries between classical ML, quantum kernels, and tool-using agents
+- Always up for conversations about applied AI, edge vision, and useful developer tools
+
+</details>
 
 <div align="center">
 
-### Building at the intersection of intelligence and engineering.
+### 2× National Hackathon Finalist · AI Dev Intern · Google Student Ambassador ’26
 
-[See all repositories](https://github.com/Adhyayan-Dimri?tab=repositories) · [Connect on LinkedIn](https://www.linkedin.com/in/adhyayan-dimri/)
+*Open to conversations about applied AI, edge inference, and agentic systems.*
+
+[Browse all builds](https://github.com/Adhyayan-Dimri?tab=repositories) · [Connect on LinkedIn](https://www.linkedin.com/in/adhyayan-dimri/)
 
 <br />
 

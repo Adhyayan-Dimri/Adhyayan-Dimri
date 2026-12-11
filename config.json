@@ -34,9 +34,9 @@
       {
         "title": "PROFILE",
         "items": [
-          {"key": "Role", "value": "CSE Undergrad @ MIT Bengaluru"},
-          {"key": "Exp", "value": "AI Dev Intern @ Internloom · ex-GEMS"},
-          {"key": "Campus", "value": "Google Student Ambassador 2026"},
+          {"key": "Now", "value": "AI Dev Intern @ Internloom"},
+          {"key": "Campus", "value": "Google Student Ambassador '26"},
+          {"key": "Degree", "value": "CSE · MIT Bengaluru '29"},
           {"key": "Awards", "value": "2x National Hackathon Finalist"}
         ]
       },
@@ -51,10 +51,10 @@
       {
         "title": "SHIPPED",
         "items": [
-          {"key": "Ocula", "value": "Edge Vision AI (458 MB RAM)"},
-          {"key": "QSVM-Dx", "value": "6-Qubit MRI Classifier (87.8%)"},
-          {"key": "ChronoOS", "value": "Agentic Chief-of-Staff (MCP)"},
-          {"key": "Dependly", "value": "Supply-Chain Risk Simulator"}
+          {"key": "Ocula", "value": "98% fewer VLM activations"},
+          {"key": "QSVM-Dx", "value": "Six-qubit MRI classifier"},
+          {"key": "ChronoOS", "value": "Bedrock · MCP agent"},
+          {"key": "Dependly", "value": "Supply-chain risk explorer"}
         ]
       }
     ]

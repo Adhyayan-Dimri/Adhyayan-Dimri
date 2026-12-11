@@ -61,15 +61,15 @@
   <g class="line" style="animation-delay:90ms"><rect x="305" y="69" width="155" height="18" rx="9" fill="#161b22" stroke="#30363d"/><circle cx="316" cy="78" r="3" fill="#39d353"/><text class="badge" x="324" y="82">B.Tech CSE &#x27;29</text></g>
   <line class="line" x1="20" y1="94" x2="460" y2="94" stroke="#30363d" style="animation-delay:160ms"/>
   <text class="line sec-title" x="20" y="114" style="animation-delay:230ms">▸ PROFILE</text>
-  <text class="line" x="20" y="132" style="animation-delay:295ms"><tspan class="key">Role</tspan></text>
+  <text class="line" x="20" y="132" style="animation-delay:295ms"><tspan class="key">Now</tspan></text>
   <text class="line sep" x="96" y="132" style="animation-delay:295ms">│</text>
-  <text class="line val" x="110" y="132" style="animation-delay:295ms">CSE Undergrad @ MIT Bengaluru</text>
-  <text class="line" x="20" y="152" style="animation-delay:360ms"><tspan class="key">Exp</tspan></text>
+  <text class="line val" x="110" y="132" style="animation-delay:295ms">AI Dev Intern @ Internloom</text>
+  <text class="line" x="20" y="152" style="animation-delay:360ms"><tspan class="key">Campus</tspan></text>
   <text class="line sep" x="96" y="152" style="animation-delay:360ms">│</text>
-  <text class="line val" x="110" y="152" style="animation-delay:360ms">AI Dev Intern @ Internloom · ex-GEMS</text>
-  <text class="line" x="20" y="172" style="animation-delay:425ms"><tspan class="key">Campus</tspan></text>
+  <text class="line val" x="110" y="152" style="animation-delay:360ms">Google Student Ambassador &#x27;26</text>
+  <text class="line" x="20" y="172" style="animation-delay:425ms"><tspan class="key">Degree</tspan></text>
   <text class="line sep" x="96" y="172" style="animation-delay:425ms">│</text>
-  <text class="line val" x="110" y="172" style="animation-delay:425ms">Google Student Ambassador 2026</text>
+  <text class="line val" x="110" y="172" style="animation-delay:425ms">CSE · MIT Bengaluru &#x27;29</text>
   <text class="line" x="20" y="192" style="animation-delay:490ms"><tspan class="key">Awards</tspan></text>
   <text class="line sep" x="96" y="192" style="animation-delay:490ms">│</text>
   <text class="line val" x="110" y="192" style="animation-delay:490ms">2x National Hackathon Finalist</text>
@@ -88,16 +88,16 @@
   <text class="line sec-title" x="20" y="334" style="animation-delay:815ms">▸ SHIPPED</text>
   <text class="line" x="20" y="352" style="animation-delay:880ms"><tspan class="key-purple">Ocula</tspan></text>
   <text class="line sep" x="96" y="352" style="animation-delay:880ms">│</text>
-  <text class="line val" x="110" y="352" style="animation-delay:880ms">Edge Vision AI (458 MB RAM)</text>
+  <text class="line val" x="110" y="352" style="animation-delay:880ms">98% fewer VLM activations</text>
   <text class="line" x="20" y="372" style="animation-delay:945ms"><tspan class="key-purple">QSVM-Dx</tspan></text>
   <text class="line sep" x="96" y="372" style="animation-delay:945ms">│</text>
-  <text class="line val" x="110" y="372" style="animation-delay:945ms">6-Qubit MRI Classifier (87.8%)</text>
+  <text class="line val" x="110" y="372" style="animation-delay:945ms">Six-qubit MRI classifier</text>
   <text class="line" x="20" y="392" style="animation-delay:1010ms"><tspan class="key-purple">ChronoOS</tspan></text>
   <text class="line sep" x="96" y="392" style="animation-delay:1010ms">│</text>
-  <text class="line val" x="110" y="392" style="animation-delay:1010ms">Agentic Chief-of-Staff (MCP)</text>
+  <text class="line val" x="110" y="392" style="animation-delay:1010ms">Bedrock · MCP agent</text>
   <text class="line" x="20" y="412" style="animation-delay:1075ms"><tspan class="key-purple">Dependly</tspan></text>
   <text class="line sep" x="96" y="412" style="animation-delay:1075ms">│</text>
-  <text class="line val" x="110" y="412" style="animation-delay:1075ms">Supply-Chain Risk Simulator</text>
+  <text class="line val" x="110" y="412" style="animation-delay:1075ms">Supply-chain risk explorer</text>
   <g class="swatches">
     <rect x="20" y="436" width="18" height="9" rx="2" fill="#ff5f56"/>
     <rect x="44" y="436" width="18" height="9" rx="2" fill="#ffbd2e"/>
