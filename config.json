@@ -51,9 +51,10 @@
       {
         "title": "SHIPPED",
         "items": [
-          {"key": "AeroFlow", "value": "Airport Ops AI (-48.3% wait time)"},
-          {"key": "QSVM-Dx", "value": "6-Qubit MRI Classifier (87.8% acc)"},
-          {"key": "Ocula", "value": "Edge Threat Vision (458 MB RAM)"}
+          {"key": "Ocula", "value": "Edge Vision AI (458 MB RAM)"},
+          {"key": "QSVM-Dx", "value": "6-Qubit MRI Classifier (87.8%)"},
+          {"key": "ChronoOS", "value": "Agentic Chief-of-Staff (MCP)"},
+          {"key": "Dependly", "value": "Supply-Chain Risk Simulator"}
         ]
       }
     ]
