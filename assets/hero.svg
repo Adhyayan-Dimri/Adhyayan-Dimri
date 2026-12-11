@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">Adhyayan Dimri — building AI systems that work in the real world</title>
+  <desc id="desc">A dark editorial banner with a luminous signal path connecting vision, quantum machine learning, and agent systems.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#090e18"/>
+      <stop offset="0.6" stop-color="#101729"/>
+      <stop offset="1" stop-color="#10111d"/>
+    </linearGradient>
+    <linearGradient id="signal" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#39d353"/>
+      <stop offset="0.52" stop-color="#54d6cf"/>
+      <stop offset="1" stop-color="#bd8cff"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#39d353" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#39d353" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#b8c9e8" stroke-opacity=".055" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="360" rx="22" fill="url(#bg)"/>
+  <rect width="1200" height="360" rx="22" fill="url(#grid)"/>
+  <circle cx="1025" cy="134" r="252" fill="url(#glow)"/>
+  <path d="M24 0h300L100 360H24z" fill="#39d353" opacity=".025"/>
+  <path d="M40 34h1120v292H40z" fill="none" stroke="#dbeafe" stroke-opacity=".12"/>
+  <path d="M40 65h1120M40 295h1120" stroke="#dbeafe" stroke-opacity=".08"/>
+
+  <text x="76" y="102" fill="#39d353" font-family="monospace" font-size="13" letter-spacing="3">ADHYAYAN DIMRI  /  ENGINEERING NOTEBOOK</text>
+  <text x="72" y="196" fill="#f4f7fb" font-family="Arial, Helvetica, sans-serif" font-size="76" font-weight="700" letter-spacing="-4">BUILDING</text>
+  <text x="72" y="269" fill="#f4f7fb" font-family="Arial, Helvetica, sans-serif" font-size="76" font-weight="700" letter-spacing="-4">INTELLIGENCE<tspan fill="#39d353">.</tspan></text>
+  <text x="78" y="310" fill="#aab7cd" font-family="monospace" font-size="14" letter-spacing="1.5">APPLIED AI   ·   EDGE VISION   ·   AGENTIC SYSTEMS</text>
+
+  <g transform="translate(755 92)">
+    <text x="0" y="-25" fill="#7f8da8" font-family="monospace" font-size="11" letter-spacing="2">FROM SIGNAL TO SYSTEM</text>
+    <path d="M27 74H365M27 157H365M27 240H365" stroke="#75839b" stroke-opacity=".3" stroke-width="1" stroke-dasharray="4 7"/>
+    <path d="M27 74H130L168 157H245L282 240H365" fill="none" stroke="url(#signal)" stroke-width="2.5"/>
+    <path d="M27 74H130L168 157H245L282 240H365" fill="none" stroke="url(#signal)" stroke-width="9" opacity=".12"/>
+    <g font-family="monospace">
+      <circle cx="27" cy="74" r="7" fill="#39d353"/><circle cx="27" cy="74" r="14" fill="none" stroke="#39d353" stroke-opacity=".35"/>
+      <text x="51" y="69" fill="#eef4ff" font-size="15" font-weight="700">PERCEIVE</text><text x="51" y="88" fill="#7f8da8" font-size="11">video · signals · context</text>
+      <circle cx="168" cy="157" r="7" fill="#54d6cf"/><circle cx="168" cy="157" r="14" fill="none" stroke="#54d6cf" stroke-opacity=".4"/>
+      <text x="192" y="152" fill="#eef4ff" font-size="15" font-weight="700">REASON</text><text x="192" y="171" fill="#7f8da8" font-size="11">models · evaluation</text>
+      <circle cx="282" cy="240" r="7" fill="#bd8cff"/><circle cx="282" cy="240" r="14" fill="none" stroke="#bd8cff" stroke-opacity=".45"/>
+      <text x="306" y="235" fill="#eef4ff" font-size="15" font-weight="700">ACT</text><text x="306" y="254" fill="#7f8da8" font-size="11">tools · products</text>
+    </g>
+  </g>
+  <text x="1070" y="310" fill="#68768f" font-family="monospace" font-size="11" text-anchor="end">MIT BLR · CSE '29</text>
+</svg>
