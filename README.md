@@ -1,60 +1,103 @@
 <div align="center">
-  <img src="./assets/contrib-heatmap.svg" alt="GitHub Contribution Heatmap" width="100%" />
-  <br /><br />
-  <table>
-    <tr>
-      <td align="center" valign="top">
-        <img src="./assets/ascii-portrait.svg" alt="Animated ASCII Portrait" width="420" />
-      </td>
-      <td align="center" valign="top">
-        <img src="./assets/info-card.svg" alt="Neofetch Info Card" width="420" />
-      </td>
-    </tr>
-  </table>
+
+<img src="./assets/contrib-heatmap.svg" alt="Contribution activity" width="100%" />
+
+<br />
+
+# ADHYAYAN DIMRI
+
+### Applied AI · Edge Computer Vision · Agentic Systems
+
+**I build AI systems that move beyond demos—into usable tools, measurable pipelines, and real interfaces.**
+
+[Projects](#selected-work) · [What I work on](#focus-areas) · [Experience](#experience) · [Connect](#connect)
+
+<br />
+
+<a href="https://github.com/Adhyayan-Dimri"><img src="https://img.shields.io/badge/GitHub-Adhyayan--Dimri-161b22?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+<a href="https://www.linkedin.com/in/adhyayan-dimri/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+
 </div>
 
 ---
 
-### 👋 About
+## About
 
-I'm **Adhyayan Dimri**, a B.Tech CSE student at **MIT Bengaluru** ('29) building applied AI/ML systems — from edge vision pipelines and quantum-classical hybrids to autonomous agents. I care about shipping things that run locally, evaluate honestly, and solve real problems.
+I’m a **B.Tech Computer Science student at MIT Bengaluru (Class of 2029)**, currently an **AI Development Intern at Internloom** and a **Google Student Ambassador (2026)**. My work spans edge video intelligence, quantum-classical machine learning, and autonomous agents.
 
----
+I’m especially interested in the engineering around an AI model: data flow, evaluation, latency, interfaces, and how the system behaves when it runs locally.
 
-### 🚀 Featured Projects
+## Selected work
 
-| Project | What it does | Stack |
-|---|---|---|
-| [**Ocula**](https://github.com/Adhyayan-Dimri/Ocula) | Local, zero-API-key video surveillance intelligence — dual YOLO threat detection, 6-class scene classifier, MIL anomaly scoring, Parquet trajectory heatmaps, LanceDB RAG, and Qwen2.5-VL conversational analysis. Runs at **458 MB RAM** on edge. | Python · PyTorch · YOLO · LanceDB |
-| [**QSVM_NeuroDx**](https://github.com/Adhyayan-Dimri/QSVM_NeuroDx) | Quantum-classical hybrid that classifies brain tumors from MRI (No Tumor / Pituitary / Meningioma / Glioma) using **VGG16 + quantum kernel SVMs** — with a full web dashboard, leak-free evaluation, and clinical-style PDF/DICOM reports. | JS · TensorFlow · Quantum SVM |
-| [**ChronoOS**](https://github.com/Adhyayan-Dimri/ChronoOS) | Autonomous executive chief-of-staff agent — multi-turn Alexa+ voice telemetry, **Amazon Bedrock**, MCP 2.0, and a Raycast-inspired glassmorphic UI. | Python · Bedrock · MCP |
-| [**Dependly**](https://github.com/Adhyayan-Dimri/Dependly) | Supply-chain risk intelligence & domino impact simulator — visualize blast radius, stop transitive CVE cascades, apply 1-click smart fixes. | TypeScript |
-| [**agenticHoneypot**](https://github.com/Adhyayan-Dimri/agenticHoneypot) | Autonomous AI honeypot that detects scam messages, engages scammers with a believable persona, and extracts bank details, UPI IDs, and phishing links. | Python · LLM Agents |
-| [**PowerConsumption_Prediction**](https://github.com/Adhyayan-Dimri/PowerConsumption_Prediction) | Context-aware load forecasting with **XGBoost + Optuna** — separate models per season/time-period/day-type, formatted Excel outputs. | Python · XGBoost · Optuna |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>👁️ <a href="https://github.com/Adhyayan-Dimri/Ocula">Ocula</a></h3>
+      <p>Local video event intelligence: a multi-stage vision pipeline, event detection, and conversational search over footage. Designed around open models and zero API keys, with an edge benchmark reporting <b>458 MB RAM</b>.</p>
+      <sub>Python · YOLO · ByteTrack · FastAPI · LanceDB · Parquet</sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🧠 <a href="https://github.com/Adhyayan-Dimri/QSVM_NeuroDx">QSVM NeuroDx</a></h3>
+      <p>A quantum-classical MRI classification pipeline combining VGG16 features with a six-qubit PennyLane quantum kernel and a React dashboard. Includes leak-aware evaluation and PDF/DICOM report generation.</p>
+      <sub>Python · TensorFlow · PennyLane · FastAPI · React</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🛰️ <a href="https://github.com/Adhyayan-Dimri/ChronoOS">ChronoOS</a></h3>
+      <p>An autonomous executive assistant concept combining voice telemetry, Amazon Bedrock, and MCP tools in a desktop-style interface.</p>
+      <sub>Python · Amazon Bedrock · MCP</sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🛡️ <a href="https://github.com/Adhyayan-Dimri/Dependly">Dependly</a></h3>
+      <p>Supply-chain risk exploration for software dependencies: inspect transitive exposure, understand downstream impact, and surface remediation options.</p>
+      <sub>TypeScript · Dependency security</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🕵️ <a href="https://github.com/Adhyayan-Dimri/agenticHoneypot">Agentic Honeypot</a></h3>
+      <p>An agent-driven scam analysis project that engages suspicious messages and extracts actionable indicators such as payment handles and phishing links.</p>
+      <sub>Python · LLM agents</sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3>⚡ <a href="https://github.com/Adhyayan-Dimri/PowerConsumption_Prediction">Power Load Forecasting</a></h3>
+      <p>Context-aware 15-minute electricity load forecasts, with separate XGBoost models by season, time period, and day type; Optuna tunes the models.</p>
+      <sub>Python · XGBoost · Optuna · Excel</sub>
+    </td>
+  </tr>
+</table>
 
-<sub>Also: [FormFlow](https://github.com/Adhyayan-Dimri/FormFlow) (AI form builder) · [SheetFusion](https://github.com/Adhyayan-Dimri/SheetFusion) (privacy-first spreadsheet merger) · [OccasionDesk](https://github.com/Adhyayan-Dimri/OccasionDesk) (AI greeting-card automation) · [DSA](https://github.com/Adhyayan-Dimri/DSA) (LeetCode practice)</sub>
+### More builds
 
----
+[FormFlow](https://github.com/Adhyayan-Dimri/FormFlow) · AI form builder & response summaries  
+[SheetFusion](https://github.com/Adhyayan-Dimri/SheetFusion) · Privacy-first spreadsheet merging  
+[OccasionDesk](https://github.com/Adhyayan-Dimri/OccasionDesk) · Automated greeting-card creation  
+[DSA](https://github.com/Adhyayan-Dimri/DSA) · Data structures & algorithm practice
 
-### 🛠️ Tech Stack
+## Focus areas
 
-**Languages:** Python · Java · C · JavaScript/TypeScript · SQL · Swift
+| Area | Tools and topics |
+|---|---|
+| **Machine learning** | PyTorch, TensorFlow, YOLO, XGBoost, Optuna, quantum ML, RAG |
+| **Building products** | Python, JavaScript/TypeScript, React, FastAPI, Node.js |
+| **Systems & data** | Docker, Kubernetes, MCP, LanceDB, SQL, Parquet |
+| **Also exploring** | C, Java, Swift, edge inference, agent workflows |
 
-**AI/ML:** PyTorch · TensorFlow · YOLO · RAG pipelines · XGBoost · Optuna · Quantum ML (quantum kernel SVM)
+## Experience
 
-**Infra & Tools:** FastAPI · React · Node · Docker · Kubernetes · MCP · LanceDB · Git
+- **AI Development Intern** — Internloom
+- **Google Student Ambassador** — 2026
+- **B.Tech Computer Science** — MIT Bengaluru, Class of 2029
+- **2× National Hackathon Finalist**
 
----
+## Connect
 
-### 💼 Experience & Education
+Interested in applied AI, edge ML, agent systems, or building useful developer tools? [Find me on LinkedIn](https://www.linkedin.com/in/adhyayan-dimri/) or explore the projects above.
 
-- **AI Dev Intern** @ Internloom
-- **GSA** — Google Student Ambassador 2026
-- **B.Tech CSE** @ MIT Bengaluru, Class of '29
-- 🏆 2× National Hackathon Finalist
-
----
-
-### 📫 Connect
-
-Feel free to reach out if you're working on applied AI, edge ML, or agents — or just want to talk shop.
+<div align="center">
+  <br />
+  <img src="./assets/ascii-portrait.svg" alt="Animated terminal-style portrait" width="420" />
+  <br />
+  <sub>Built with curiosity, shipped one experiment at a time.</sub>
+</div>
