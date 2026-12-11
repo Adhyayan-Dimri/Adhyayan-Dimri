@@ -11,8 +11,6 @@
 
 </div>
 
-<br />
-
 ## ⚡ What I build
 
 I’m **Adhyayan Dimri**, a Computer Science student at **MIT Bengaluru, Class of 2029**. I build applied AI systems from the first model call to the last-mile interface: edge video intelligence, quantum-classical ML, voice agents, and tools that make complex data easier to use.
