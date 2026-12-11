@@ -38,6 +38,7 @@ My favorite problems sit at the seams: how a model gets its input, when it shoul
 <table>
 <tr>
 <td width="38%" valign="top" align="center">
+<br /><br />
 <img src="./assets/ascii-portrait.svg" alt="Animated ASCII portrait, rendered from pixels as a terminal character field" width="100%" />
 </td>
 <td width="62%" valign="top">
